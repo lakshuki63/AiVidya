@@ -1,0 +1,52 @@
+name: Update AI news
+
+# Runs on GitHub's servers 3 times a day, even when your computer is off.
+# Times are UTC. IST = UTC + 5:30. GitHub may start runs a few minutes late.
+on:
+  schedule:
+    - cron: "17 3 * * *"    # 08:47 IST
+    - cron: "43 8 * * *"    # 14:13 IST
+    - cron: "11 15 * * *"   # 20:41 IST
+  workflow_dispatch: {}     # "Run workflow" button for testing
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch news and rebuild post index
+        id: run
+        run: |
+          python scripts/build_posts.py
+          MSG="$(python scripts/fetch_news.py)"
+          echo "msg=$MSG" >> "$GITHUB_OUTPUT"
+
+      - name: Commit as you (counts on your contribution graph)
+        env:
+          GIT_NAME: ${{ vars.GIT_NAME }}
+          GIT_EMAIL: ${{ vars.GIT_EMAIL }}
+          MSG: ${{ steps.run.outputs.msg }}
+        run: |
+          if [ -z "$GIT_EMAIL" ]; then
+            echo "Add GIT_NAME and GIT_EMAIL under Settings > Secrets and variables > Actions > Variables" >&2
+            exit 1
+          fi
+          git config user.name  "$GIT_NAME"
+          git config user.email "$GIT_EMAIL"
+          git add -A
+          git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
+          git commit -m "$MSG"
+          git pull --rebase
+          git push

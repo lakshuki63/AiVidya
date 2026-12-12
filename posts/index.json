@@ -1,0 +1,31 @@
+[
+ {
+  "slug": "2026-12-12-how-to-read-an-ai-paper",
+  "title": "How to read an AI research paper (as a student)",
+  "author": "AiVidya Team",
+  "date": "2026-12-12",
+  "tags": [
+   "research",
+   "beginners",
+   "papers"
+  ],
+  "type": "blog",
+  "video": "",
+  "summary": "A simple three-pass method to get real value from AI papers without getting lost in the math.",
+  "minutes": 1
+ },
+ {
+  "slug": "2026-12-12-welcome-to-aividya",
+  "title": "Welcome to AiVidya 👋",
+  "author": "AiVidya Team",
+  "date": "2026-12-12",
+  "tags": [
+   "announcement",
+   "community"
+  ],
+  "type": "blog",
+  "video": "",
+  "summary": "What AiVidya is, what you'll find here, and how to publish your own blog or vlog.",
+  "minutes": 1
+ }
+]

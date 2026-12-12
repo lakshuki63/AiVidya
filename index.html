@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AiVidya · AI news, trends & writing for curious minds</title>
+  <meta name="description" content="AiVidya: daily AI news and trends, blogs and vlogs, and learning resources for AI nerds and students.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#/" class="logo"><span class="logo-mark">AI</span>Vidya</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <nav id="nav">
+        <a href="#/" data-route="home">Home</a>
+        <a href="#/news" data-route="news">News</a>
+        <a href="#/blog" data-route="blog">Blogs &amp; Vlogs</a>
+        <a href="#/learn" data-route="learn">Learn</a>
+        <a href="#/saved" data-route="saved">Saved</a>
+        <a href="#/write" data-route="write" class="btn btn-primary btn-sm">✍️ Write</a>
+        <button class="theme-btn" id="themeBtn" aria-label="Switch light or dark theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" tabindex="-1">
+    <p class="muted">Loading…</p>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span><strong>AiVidya</strong> · <em>vidya</em> (विद्या) means knowledge</span>
+      <span class="muted">News updates automatically 3× a day · Built with ❤️ for AI learners</span>
+    </div>
+  </footer>
+</body>
+</html>
