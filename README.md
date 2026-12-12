@@ -1,91 +1,162 @@
-# 🧠 AiVidya
+<div align="center">
 
-**AI news, trends, blogs, vlogs and learning: all in one place, for AI nerds and students.**
+# AiVidya
 
-*Vidya* (विद्या) means *knowledge*.
+**An AI news, trends and learning platform for students and practitioners.**
 
-| Page | What it does |
+*Vidya* (विद्या): Sanskrit for *knowledge*
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![GitHub Models](https://img.shields.io/badge/LLM-GitHub%20Models-181717?logo=github)
+![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?logo=vercel)
+
+</div>
+
+---
+
+## Overview
+
+AiVidya brings together news from AI research labs, academic preprints, open-source communities and the tech press. It cleans and de-duplicates the stories, analyses them for emerging topics, and uses a large language model to write a daily briefing. Students can also publish their own articles and video blogs on the platform.
+
+The site needs no backend server or database. A scheduled data pipeline produces versioned JSON datasets, and a static front end renders them.
+
+## Features
+
+| Feature | Description |
 |---|---|
-| **Home** | Today's AI briefing, hottest topics, the latest news, and community posts |
-| **🧠 Briefing** | A daily 5-point summary of AI news **written by an LLM** from that day's top 45 stories, with a 🎓 *Student mode* that explains the jargon and links to every source |
-| **News** | Stories from 11 sources (research labs, papers, tech news, Hacker News), with search, category and topic filters. **The same story from several sites is grouped into one card** ("🔗 3 sources") |
-| **📈 Trends** | **AI Trend Radar**: daily topic counts over 30 days, a "Rising this week" list with week-over-week change, and an interactive chart with a table view |
-| **Blogs & Vlogs** | Community posts written in Markdown. Vlogs embed a YouTube video |
-| **Write** | Markdown editor with live preview, autosaved drafts, and one-click *Publish on GitHub* |
-| **Learn** | A beginner roadmap, free courses and an AI glossary |
-| **Saved** | Your starred news stories, kept in your browser |
+| **Daily AI Briefing** | An LLM-generated summary of the day's five most important developments, based on the top 45 stories. Every point cites its sources. A *Student mode* rewrites each point for beginners and defines technical terms. |
+| **AI Trend Radar** | A 30-day time series of coverage for 18 AI topics. Shows topics rising or cooling week over week, with an interactive chart and an accessible table view. |
+| **Story clustering** | Detects when several outlets report the same story and merges them into a single card attributed to every source. |
+| **News feed** | Aggregates 11 sources, including research labs, arXiv (cs.AI, cs.LG), tech media and Hacker News, with full-text search, category filters and topic filters. |
+| **Blogs & vlogs** | Community posts written in Markdown. Video posts embed YouTube content. |
+| **Markdown editor** | Live preview, autosaved drafts and one-click publishing to the repository. |
+| **Learning hub** | A structured learning roadmap, curated free courses and a glossary of core AI terms. |
+| **Reading list** | Readers can bookmark stories for later, stored locally in the browser. |
 
-It's a **static site**: plain HTML, CSS and JavaScript. No server, no database, no build step.
+The interface supports light and dark themes, works on mobile, and is built with semantic, accessible HTML.
 
-## How it works
+## Architecture
 
 ```
- RSS/Atom feeds (11)          GitHub Actions (hourly, random 1–6 commits/day)
-        │                                     │
-        ▼                                     ▼
- fetch_news.py ──► topic tagging ──► analysis.py: story clustering + trend history
-        │                                     │
-        ▼                                     ▼
- data/news.json            data/trends.json            briefing.py ──► GitHub Models (LLM)
- data/archive/*.json                                         │
-        └──────────────────────┬─────────────────────────────┘
-                               ▼
-                 git commit ──► Vercel redeploys the static site
+                ┌──────────────────────────────────────────────┐
+  11 RSS/Atom   │  Data pipeline (GitHub Actions, scheduled)   │
+  feeds  ──────►│                                              │
+                │  fetch_news.py   ingest · clean · tag topics │
+                │        │                                     │
+                │  analysis.py     clustering · trend series   │
+                │        │                                     │
+                │  briefing.py ──► GitHub Models (LLM)         │
+                └────────┬─────────────────────────────────────┘
+                         ▼
+          data/news.json · data/trends.json · data/briefings/
+                         │
+                         ▼
+          Static front end (HTML · CSS · vanilla JS) ──► Vercel
 ```
 
-- **`scripts/fetch_news.py`** pulls the feeds (standard-library Python, no dependencies), cleans the summaries, tags each story with topics, and keeps a daily archive.
-- **`scripts/analysis.py`**
-  - **Story clustering:** compares keyword overlap in titles and summaries (Jaccard similarity, within a 72-hour window) to merge the same news from different outlets. It also removes re-posts from the same site.
-  - **Trend Radar:** buckets every archived story by publish date (IST), counts topics per day, and compares this week's *share* of coverage with last week's to find rising and cooling topics. It only shows % changes once there's enough history to be meaningful.
-- **`scripts/briefing.py`** sends the day's top 45 stories (ranked by recency and how many outlets covered them) to a free model on **GitHub Models**, using the workflow's own token. Output is strict JSON. Every point must cite real story numbers, and uncited points are dropped. If the model is unavailable, the site keeps showing the last briefing.
-- **`scripts/should_run.py`** gives each day a random plan of 1–6 update times, seeded by the date, so there's no state to store.
+### Data pipeline
 
-The workflow commits under your name (`GIT_NAME` / `GIT_EMAIL` variables), so updates count on your contribution graph.
+- **Ingestion** (`scripts/fetch_news.py`): parses RSS 2.0, RSS 1.0 (RDF) and Atom feeds using only the Python standard library. It normalises dates to UTC, strips feed boilerplate, and tags each story against a set of topic patterns. A failing source is logged and skipped, so it never interrupts a run. A daily archive keeps the full history.
+- **Story clustering** (`scripts/analysis.py`): measures keyword similarity between headlines and summaries using Jaccard overlap, within a 72-hour window. Stories that pass the threshold are grouped under a lead story. Research papers are never merged, and exact re-posts from the same outlet are removed.
+- **Trend analysis** (`scripts/analysis.py`): buckets every archived story by publication date (IST) to build daily counts per topic. Momentum is each topic's *share* of total coverage this week compared with last week, which keeps the measure robust when overall news volume changes. Percentage changes are only shown once there's enough history for them to be meaningful.
+- **LLM briefing** (`scripts/briefing.py`): ranks stories by recency and how many outlets covered them, then prompts a model on GitHub Models for structured JSON output. Several guardrails apply:
+  - the model may only use the supplied stories
+  - every point must cite valid story references, and uncited points are dropped
+  - output fields are length-limited
+  - the script falls back through a list of models
+  - if generation fails, the previous briefing stays live
 
-`.github/workflows/build-posts.yml` rebuilds `posts/index.json` whenever a new post is added.
+### Front end
 
-## One-time setup
+A single-page application with hash-based routing, written in dependency-free JavaScript. Markdown is rendered with [marked](https://github.com/markedjs/marked) and sanitised with [DOMPurify](https://github.com/cure53/DOMPurify). The trend chart is a custom SVG component with a crosshair tooltip. Its colour palette was checked for colour-vision-deficiency separation and contrast in both themes.
 
-1. **Commit identity:** go to **Settings → Secrets and variables → Actions → Variables** and add:
-   - `GIT_NAME`: your name
-   - `GIT_EMAIL`: an email **verified on your GitHub account** (or your `…@users.noreply.github.com` address)
-2. **Permissions:** go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**.
-3. **First run:** go to **Actions → Update AI news → Run workflow** (tick *Re-write today's AI briefing* to get one straight away).
-4. **Go live:** go to **Settings → Pages → Deploy from a branch → `main` / `(root)`**.
-   The site will be at `https://lakshuki63.github.io/AiVidya/`.
-   (GitHub Pages is free for public repos. Private repos need GitHub Pro, or you can host free on Netlify, Vercel or Cloudflare Pages.)
-5. **Private repo?** Turn on **Private contributions** on your profile so the green squares show for everyone.
+## Project structure
 
-## Writing a post
+```
+.
+├── index.html                 # App shell
+├── assets/
+│   ├── app.js                 # Routing, pages, chart, editor
+│   └── style.css              # Design tokens and components (light/dark)
+├── scripts/
+│   ├── fetch_news.py          # Feed ingestion and topic tagging
+│   ├── analysis.py            # Story clustering and trend series
+│   ├── briefing.py            # LLM daily briefing
+│   ├── build_posts.py         # Builds the post index from Markdown front matter
+│   └── should_run.py          # Pipeline scheduling
+├── data/                      # Generated datasets (news, trends, briefings, archive)
+├── posts/                     # Community posts (Markdown)
+└── .github/workflows/         # Data pipeline and post indexing
+```
 
-Use the **Write** page on the site, or add a file to `posts/` like `2026-12-12-my-post.md`:
+## Getting started
+
+### Run locally
+
+```bash
+git clone https://github.com/lakshuki63/AiVidya.git
+cd AiVidya
+python -m http.server 8000      # then open http://localhost:8000
+```
+
+### Refresh the data locally
+
+```bash
+cd scripts
+python fetch_news.py            # fetch feeds, cluster stories, update trends
+python build_posts.py           # rebuild the post index
+GITHUB_TOKEN=<token> FORCE_BRIEFING=true python briefing.py   # needs a token with models:read
+```
+
+### Configuration
+
+Repository variables (**Settings → Secrets and variables → Actions → Variables**):
+
+| Variable | Purpose |
+|---|---|
+| `GIT_NAME`, `GIT_EMAIL` | Author identity for pipeline updates |
+| `AI_MODEL` *(optional)* | Model ID for the briefing, e.g. `openai/gpt-4.1`. Defaults to `openai/gpt-4.1-mini` with fallbacks |
+
+The workflow needs **Read and write permissions** (**Settings → Actions → General**). It uses the built-in `GITHUB_TOKEN` with the `models: read` scope, so no external API keys are required.
+
+You can customise sources, topics and the pipeline:
+- **Sources and topics:** `FEEDS` and `TOPICS` in `scripts/fetch_news.py`
+- **Clustering thresholds:** `cluster()` in `scripts/analysis.py`
+- **Briefing prompt:** `SYSTEM` and `PROMPT` in `scripts/briefing.py`
+
+## Contributing a post
+
+Use the **Write** page on the site, or add a Markdown file to `posts/`:
 
 ```markdown
 ---
-title: My post
+title: Building my first RAG application
 author: Your Name
 date: 2026-12-12
-tags: llms, beginners
-type: blog          # or vlog
+tags: rag, llms, tutorial
+type: blog            # or: vlog
 video: https://www.youtube.com/watch?v=...   # vlogs only
-summary: One line for the card.
+summary: A one-line description shown on the post card.
 ---
 
-Write in **Markdown** here.
+Your content in Markdown.
 ```
 
-## Run it locally
+The post index rebuilds automatically when a new post is merged.
 
-```bash
-python -m http.server 8000
-# open http://localhost:8000
-```
+## Roadmap
 
-## Customise
+- [ ] Semantic search over the archive using text embeddings
+- [ ] Plain-language summaries of arXiv papers with difficulty levels
+- [ ] Daily quiz generated from the news, for students
+- [ ] Weekly email digest
 
-- **AI model for the briefing:** set an `AI_MODEL` repository variable (e.g. `openai/gpt-4.1`). Default: `openai/gpt-4.1-mini`, with automatic fallbacks.
-- **Re-write today's briefing:** Actions → Update AI news → Run workflow → tick *Re-write today's AI briefing*.
-- **News sources and trending topics:** `FEEDS` and `TOPICS` in `scripts/fetch_news.py`
-- **How many updates a day:** `COUNTS` and `WEIGHTS` in `scripts/should_run.py`
-- **Colours:** the CSS variables at the top of `assets/style.css`
-- **Repo used by the Publish button:** `CONFIG` at the top of `assets/app.js`
+## Acknowledgements
+
+News content belongs to its respective publishers. AiVidya shows headlines and short excerpts and always links to the original source. AI-generated briefings are summaries; readers should consult the cited sources.
+
+## License
+
+Released under the [MIT License](LICENSE).
