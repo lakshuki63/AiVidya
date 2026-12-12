@@ -53,7 +53,7 @@ jobs:
           FORCE_BRIEFING: ${{ inputs.force_briefing }}
         run: python scripts/briefing.py
 
-      - name: Commit as you (counts on your contribution graph)
+      - name: Commit and push
         if: steps.gate.outputs.go == 'yes'
         env:
           GIT_NAME: ${{ vars.GIT_NAME }}

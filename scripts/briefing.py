@@ -96,11 +96,19 @@ def call_model(model: str, token: str, user: str) -> dict:
     req = urllib.request.Request(ENDPOINT, data=body, method="POST", headers={
         "Authorization": f"Bearer {token}",
         "Content-Type": "application/json",
-        "Accept": "application/json",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
     })
     with urllib.request.urlopen(req, timeout=90) as r:
-        data = json.loads(r.read())
-    text = data["choices"][0]["message"]["content"]
+        raw = r.read().decode("utf-8", "replace")
+        status, ctype = r.status, r.headers.get("Content-Type", "")
+    try:
+        data = json.loads(raw)
+    except ValueError:
+        raise ValueError(f"non-JSON response (HTTP {status}, {ctype}): {raw[:300]!r}")
+    if "choices" not in data:
+        raise ValueError(f"unexpected response (HTTP {status}): {raw[:300]!r}")
+    text = data["choices"][0]["message"].get("content") or ""
     text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
     return json.loads(text)
 
@@ -156,7 +164,7 @@ def main() -> None:
             break
         except (urllib.error.URLError, KeyError, ValueError, TimeoutError) as e:
             detail = e.read().decode()[:300] if isinstance(e, urllib.error.HTTPError) else e
-            print(f"[briefing] {model} failed: {detail}", file=sys.stderr)
+            print(f"[briefing] {model} failed: {type(e).__name__}: {detail}", file=sys.stderr)
     else:
         return
 

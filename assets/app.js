@@ -300,7 +300,8 @@ const pages = {
       <div class="note">ℹ️ <b>How publishing works:</b> "Publish on GitHub" opens a new file in the <code>posts/</code> folder of the
         <a href="https://github.com/${CONFIG.repo}" target="_blank" rel="noopener">AiVidya repo</a> with your post filled in.
         Click <b>Commit changes</b> there. If you're not a collaborator, GitHub turns it into a pull request for review.
-        Once it's merged, the post shows up on the site in about a minute.</div></div>`;
+        Once it's merged, the post shows up on the site in about a minute.</div>
+      <div class="note pubmsg" id="pubmsg" hidden></div></div>`;
     const F = id => document.getElementById(id);
     const map = { title: "f-title", author: "f-author", tags: "f-tags", type: "f-type", video: "f-video", summary: "f-summary", body: "f-body" };
     Object.entries(map).forEach(([k, id]) => F(id).value = draft[k] || "");
@@ -337,13 +338,18 @@ const pages = {
       const d = check(); if (!d) return;
       const content = build(d);
       const base = `https://github.com/${CONFIG.repo}/new/${CONFIG.branch}/posts?filename=${encodeURIComponent(filename())}`;
-      if (encodeURIComponent(content).length < 6000) {
-        window.open(`${base}&value=${encodeURIComponent(content)}`, "_blank", "noopener");
-      } else {
-        // Very long posts don't fit in a URL: copy to clipboard and let the writer paste.
-        try { await navigator.clipboard.writeText(content); toast("Long post copied: paste it into GitHub"); } catch { toast("Use 'Copy Markdown', then paste into GitHub"); }
-        window.open(base, "_blank", "noopener");
-      }
+      const fits = encodeURIComponent(content).length < 6000;
+      const url = fits ? `${base}&value=${encodeURIComponent(content)}` : base;
+      if (!fits) { try { await navigator.clipboard.writeText(content); } catch { /* shown below */ } }
+      // Show a real link as well: some browsers block new tabs opened by scripts.
+      F("pubmsg").hidden = false;
+      F("pubmsg").innerHTML = `<b>Almost done!</b> ${fits ? "GitHub should open in a new tab with your post filled in." : "Your post is long, so it was copied to your clipboard: paste it into the GitHub editor."}
+        <ol><li>Sign in to GitHub if asked (you need access to <code>${esc(CONFIG.repo)}</code>).</li>
+        <li>Scroll down and click <b>Commit changes…</b>, then <b>Commit changes</b> again.</li>
+        <li>Your post appears on the site in about 1–2 minutes.</li></ol>
+        <a class="btn btn-primary btn-sm" href="${esc(url)}" target="_blank" rel="noopener">Open GitHub to publish ↗</a>`;
+      F("pubmsg").scrollIntoView({ behavior: "smooth", block: "center" });
+      window.open(url, "_blank", "noopener");
     };
   },
 
