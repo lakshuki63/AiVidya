@@ -156,6 +156,3 @@ The post index rebuilds automatically when a new post is merged.
 
 News content belongs to its respective publishers. AiVidya shows headlines and short excerpts and always links to the original source. AI-generated briefings are summaries; readers should consult the cited sources.
 
-## License
-
-Released under the [MIT License](LICENSE).
