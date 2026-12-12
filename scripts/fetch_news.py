@@ -19,9 +19,12 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+from analysis import build_trends, cluster, load_archive
+
 ROOT = Path(__file__).resolve().parent.parent
 NEWS_FILE = ROOT / "data" / "news.json"
 ARCHIVE_DIR = ROOT / "data" / "archive"
+TRENDS_FILE = ROOT / "data" / "trends.json"
 IST = timezone(timedelta(hours=5, minutes=30))
 
 # name, url, category
@@ -54,14 +57,14 @@ TOPICS = {
     "RAG & Search": r"\brag\b|retrieval",
     "AI Safety": r"safety|alignment|jailbreak",
     "Regulation": r"regulat|\blaws?\b|policy|\bai act\b",
-    "Chips & Compute": r"\bgpus?\b|nvidia|chips?\b|compute|datacenter|data center",
+    "Chips & Compute": r"\bgpus?\b|nvidia|\bchips?\b|\bcompute\b|datacenter|data center",
     "Fine-tuning": r"fine[- ]tun|lora\b",
     "Benchmarks": r"benchmark|leaderboard",
     "Coding AI": r"coding|code generation|copilot|developer",
     "Speech & Audio": r"speech|audio|voice",
     "Healthcare AI": r"health|medical|clinical|drug",
-    "Startups & Funding": r"raises|funding|startup|valuation|acquir",
-    "Education": r"student|education|learning platform|course",
+    "Startups & Funding": r"\braises\b|funding|startup|\bvaluation|acquir",
+    "Education": r"student|education|learning platform|\bcourses?\b",
 }
 
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -73,6 +76,15 @@ def clean(text: str | None, limit: int = 0) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     if limit and len(text) > limit:
         text = text[: limit - 1].rsplit(" ", 1)[0] + "…"
+    return text
+
+
+def tidy_summary(text: str) -> str:
+    """Remove feed boilerplate (arXiv headers, Hacker News link lists)."""
+    text = re.sub(r"^arXiv:\S+\s+Announce Type:\s*\S+\s*(Abstract:)?\s*", "", text or "")
+    if text.startswith("Article URL:"):
+        m = re.search(r"Points:\s*(\d+).*?# Comments:\s*(\d+)", text)
+        return f"Discussed on Hacker News · {m.group(1)} points · {m.group(2)} comments" if m else ""
     return text
 
 
@@ -164,7 +176,8 @@ def main() -> None:
 
     articles: list[dict] = []
     ok, failed = [], []
-    for name, url, cat in FEEDS:
+    offline = "--offline" in sys.argv  # rebuild from saved data without fetching (for testing)
+    for name, url, cat in ([] if offline else FEEDS):
         try:
             got = parse_feed(fetch(url), name, cat)
             articles.extend(got)
@@ -180,10 +193,13 @@ def main() -> None:
         if a["url"] in seen:
             continue
         seen.add(a["url"])
+        a["summary"] = tidy_summary(a.get("summary", ""))
         a["topics"] = tag_topics(a)
+        for k in ("cluster", "lead", "also"):
+            a.pop(k, None)
         merged.append(a)
     merged.sort(key=lambda a: a.get("published") or "", reverse=True)
-    merged = merged[:MAX_TOTAL]
+    merged = cluster(merged[:MAX_TOTAL])
 
     now = datetime.now(IST)
     data = {
@@ -203,6 +219,10 @@ def main() -> None:
     day_urls = {a["url"] for a in day}
     day += [a for a in articles if a["url"] not in day_urls]
     day_file.write_text(json.dumps(day, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    # Trend Radar: topic counts per day over the last 30 days, from the whole archive.
+    trends = build_trends(load_archive(ARCHIVE_DIR) + merged, TOPICS)
+    TRENDS_FILE.write_text(json.dumps(trends, ensure_ascii=False) + "\n", encoding="utf-8")
 
     new = sum(1 for a in articles if a["url"] not in old_urls)
     top = data["trending"][0]["topic"] if data["trending"] else "AI"

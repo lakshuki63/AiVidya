@@ -5,7 +5,7 @@ const CONFIG = {
 };
 
 const $app = document.getElementById("app");
-const state = { news: null, posts: null };
+const state = { news: null, posts: null, trends: null, briefings: {} };
 
 /* ---------------- helpers ---------------- */
 const esc = (s = "") => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -41,6 +41,10 @@ async function getJSON(url, fallback) {
 }
 async function loadNews() { return state.news ??= await getJSON("data/news.json", { articles: [], trending: [] }); }
 async function loadPosts() { return state.posts ??= await getJSON("posts/index.json", []); }
+async function loadTrends() { return state.trends ??= await getJSON("data/trends.json", null); }
+async function loadBriefingDates() { return state.briefingDates ??= await getJSON("data/briefings/index.json", []); }
+async function loadBriefing(date) { return state.briefings[date] ??= await getJSON(`data/briefings/${date}.json`, null); }
+const leadsOnly = list => list.filter(a => a.lead !== false);
 function md(text) {
   const html = window.marked ? marked.parse(text) : `<pre>${esc(text)}</pre>`;
   return window.DOMPurify ? DOMPurify.sanitize(html) : esc(text);
@@ -75,9 +79,11 @@ const saved = {
 function newsCard(a, i) {
   const on = saved.has(a.url);
   return `<article class="card">
-    <div class="meta"><span class="source">${esc(a.source)}</span><span>·</span><span>${timeAgo(a.published) || esc(a.category || "")}</span></div>
+    <div class="meta"><span class="source">${esc(a.source)}</span><span>·</span><span>${timeAgo(a.published) || esc(a.category || "")}</span>
+      ${(a.also || []).length ? `<span class="multi" title="Also covered by ${esc(a.also.map(x => x.source).join(", "))}">🔗 ${a.also.length + 1} sources</span>` : ""}</div>
     <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
     ${a.summary ? `<p>${esc(a.summary)}</p>` : ""}
+    ${(a.also || []).length ? `<div class="also">Also on: ${a.also.map(x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.source)}</a>`).join(", ")}</div>` : ""}
     <div class="card-foot">
       <div>${(a.topics || []).slice(0, 2).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
       <button class="save-btn ${on ? "on" : ""}" data-save="${i}" title="${on ? "Remove from saved" : "Save for later"}" aria-label="Save">${on ? "★" : "☆"}</button>
@@ -109,8 +115,11 @@ const emptyNews = `<div class="empty"><h3>News is on its way 🚀</h3>
 /* ---------------- pages ---------------- */
 const pages = {
   async home() {
-    const [news, posts] = await Promise.all([loadNews(), loadPosts()]);
-    const top = news.articles.slice(0, 6);
+    const [news, posts, trends, dates] = await Promise.all([loadNews(), loadPosts(), loadTrends(), loadBriefingDates()]);
+    // Home shows mostly news, plus the newest research paper.
+    const leads = leadsOnly(news.articles);
+    const top = [...leads.filter(a => a.category !== "Papers").slice(0, 5), ...leads.filter(a => a.category === "Papers").slice(0, 1)];
+    const brief = dates.length ? await loadBriefing(dates[0]) : null;
     $app.innerHTML = `
       <section class="hero">
         <div>
@@ -131,9 +140,20 @@ const pages = {
             <div class="stat"><b>${(news.sources_ok || []).length || "11"}</b><span>sources</span></div>
             <div class="stat"><b>${posts.length}</b><span>posts</span></div>
           </div>
-          <p class="muted small" style="margin:12px 0 0">${news.updated ? `Updated ${timeAgo(news.updated)}` : "Updates 3× daily"}</p>
+          <p class="muted small" style="margin:12px 0 0">${news.updated ? `Updated ${timeAgo(news.updated)}` : "Updates daily"}</p>
         </div>
       </section>
+
+      ${brief ? `<section class="section"><a class="brief-teaser" href="#/briefing">
+        <div><span class="kicker">🧠 Today's AI Briefing · ${fmtDate(brief.date)}</span>
+        <h2>${esc(brief.headline)}</h2>
+        <ul>${brief.points.slice(0, 3).map(p => `<li>${esc(p.title)}</li>`).join("")}</ul></div>
+        <span class="btn btn-primary btn-sm">Read the briefing →</span></a></section>` : ""}
+
+      ${trends && trends.rising.length ? `<section class="section">
+        <div class="section-head"><h2>${trends.baseline_ok ? "🚀 Rising this week" : "🔥 Hottest this week"}</h2><a href="#/trends">Trend Radar →</a></div>
+        <div class="chips">${trends.rising.map(r => `<a class="chip" href="#/trends?t=${encodeURIComponent(r.topic)}">${esc(r.topic)}<span class="n">${r.change != null ? (r.change > 0 ? "+" : "") + r.change + "%" : r.recent + " stories"}</span></a>`).join("")}</div>
+      </section>` : ""}
 
       <section class="section">
         <div class="section-head"><h2>📰 Latest AI news</h2><a href="#/news">All news →</a></div>
@@ -163,7 +183,7 @@ const pages = {
     const cats = ["All", ...new Set(news.articles.map(a => a.category).filter(Boolean))];
     $app.innerHTML = `
       <h1 class="page-title">AI News & Trends</h1>
-      <p class="muted">${news.updated ? `Last updated ${timeAgo(news.updated)} · ` : ""}From ${(news.sources_ok || []).length || "11"} sources, refreshed 3× a day.</p>
+      <p class="muted">${news.updated ? `Last updated ${timeAgo(news.updated)} · ` : ""}From ${(news.sources_ok || []).length || "11"} sources, refreshed several times a day. Stories covered by several sites are grouped into one card.</p>
       <div class="chips" id="topics">${news.trending.map(t =>
         `<button class="chip ${t.topic === topic ? "on" : ""}" data-topic="${esc(t.topic)}">🔥 ${esc(t.topic)}<span class="n">${t.count}</span></button>`).join("")}</div>
       <div class="toolbar">
@@ -172,10 +192,10 @@ const pages = {
       </div>
       <div id="list"></div>`;
     const render = () => {
-      const list = news.articles.filter(a =>
+      const list = leadsOnly(news.articles).filter(a =>
         (cat === "All" || a.category === cat) &&
         (!topic || (a.topics || []).includes(topic)) &&
-        (!q || (a.title + " " + a.summary + " " + a.source).toLowerCase().includes(q)));
+        (!q || (a.title + " " + a.summary + " " + a.source + " " + (a.also || []).map(x => x.source).join(" ")).toLowerCase().includes(q)));
       document.getElementById("list").innerHTML = !news.articles.length ? emptyNews
         : list.length ? `<div class="grid">${list.map(newsCard).join("")}</div>`
         : `<div class="empty"><h3>No matches</h3><p>Try another search or filter.</p></div>`;
@@ -327,6 +347,100 @@ const pages = {
     };
   },
 
+  async briefing(params) {
+    const dates = await loadBriefingDates();
+    if (!dates.length) {
+      $app.innerHTML = `<h1 class="page-title">🧠 Daily AI Briefing</h1><div class="empty"><h3>The first briefing is on its way</h3>
+        <p>An AI model reads the day's 45 top stories and writes a 5-point briefing every afternoon. You can also start it from
+        <b>Actions → Update AI news → Run workflow</b> with "Re-write today's AI briefing" ticked.</p></div>`;
+      return;
+    }
+    const date = dates.includes(params.get("d")) ? params.get("d") : dates[0];
+    const b = await loadBriefing(date);
+    let student = store.get("aividya:student", false);
+    const i = dates.indexOf(date);
+    $app.innerHTML = `<article class="post briefing">
+      <div class="brief-nav">
+        ${dates[i + 1] ? `<a class="btn btn-sm" href="#/briefing?d=${dates[i + 1]}">← ${fmtDate(dates[i + 1])}</a>` : "<span></span>"}
+        <select id="bdate" aria-label="Choose a date">${dates.map(d => `<option value="${d}" ${d === date ? "selected" : ""}>${fmtDate(d)}</option>`).join("")}</select>
+        ${i > 0 ? `<a class="btn btn-sm" href="#/briefing?d=${dates[i - 1]}">${fmtDate(dates[i - 1])} →</a>` : "<span></span>"}
+      </div>
+      <span class="kicker">🧠 Daily AI Briefing · ${fmtDate(date)}</span>
+      <h1 class="brief-head">${esc(b?.headline || "Briefing unavailable")}</h1>
+      <div class="brief-bar">
+        <label class="switch"><input type="checkbox" id="student" ${student ? "checked" : ""}><span></span> 🎓 Student mode <small class="muted">explains the jargon</small></label>
+        <span class="muted small">Written by AI from ${b?.stories_read || "today's"} stories · always check the sources</span>
+      </div>
+      <ol class="points" id="points"></ol>
+      ${b?.term ? `<div class="term"><span class="kicker">📖 Term of the day</span><h3>${esc(b.term.word)}</h3><p>${esc(b.term.meaning)}</p></div>` : ""}
+    </article>`;
+    const render = () => {
+      document.getElementById("points").innerHTML = (b?.points || []).map(p => `<li>
+        <h3>${esc(p.title)}</h3>
+        <p>${esc(student && p.student ? p.student : p.summary)}</p>
+        ${student && p.student ? `<p class="muted small">In short: ${esc(p.summary)}</p>` : ""}
+        <div class="src">Sources: ${p.sources.map(x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" title="${esc(x.title)}">${esc(x.source)}</a>`).join(" · ")}</div>
+      </li>`).join("");
+    };
+    document.getElementById("student").onchange = e => { student = e.target.checked; store.set("aividya:student", student); render(); };
+    document.getElementById("bdate").onchange = e => { location.hash = `#/briefing?d=${e.target.value}`; };
+    render();
+  },
+
+  async trends(params) {
+    const t = await loadTrends();
+    if (!t || !Object.keys(t.topics).length) {
+      $app.innerHTML = `<h1 class="page-title">📈 AI Trend Radar</h1><div class="empty"><h3>Collecting data…</h3><p>Trends appear after the first news updates.</p></div>`;
+      return;
+    }
+    const names = Object.keys(t.topics).sort((a, b) => sum(t.topics[b].slice(-7)) - sum(t.topics[a].slice(-7)));
+    const want = params.get("t");
+    let picked = want && t.topics[want] ? [want] : names.slice(0, 3);
+    let asTable = false;
+    const fmtChange = r => r.change == null ? `${r.recent} stories` : `${r.change > 0 ? "▲ +" : "▼ "}${r.change}%`;
+    $app.innerHTML = `
+      <h1 class="page-title">📈 AI Trend Radar</h1>
+      <p class="muted">How often each topic appears in AI news, day by day, over the last 30 days. It's built from every story AiVidya has collected.</p>
+      ${t.baseline_ok ? "" : `<div class="note" style="margin-bottom:8px">📡 The radar is still building its history (${t.days_with_data} days with stories so far). Week-over-week % changes switch on once there are two full weeks of data. Until then, this shows the hottest topics.</div>`}
+      <div class="radar-cols">
+        <div class="card"><h3>${t.baseline_ok ? "🚀 Rising this week" : "🔥 Hottest this week"}</h3>
+          <ul class="movers">${t.rising.map(r => `<li><button class="linkish" data-pick="${esc(r.topic)}">${esc(r.topic)}</button><span class="${r.change == null ? "" : "up"}">${fmtChange(r)}</span></li>`).join("") || "<li class='muted'>Nothing yet</li>"}</ul></div>
+        ${t.baseline_ok ? `<div class="card"><h3>📉 Cooling down</h3>
+          <ul class="movers">${t.falling.map(r => `<li><button class="linkish" data-pick="${esc(r.topic)}">${esc(r.topic)}</button><span class="down">${fmtChange(r)}</span></li>`).join("") || "<li class='muted'>Nothing cooling this week</li>"}</ul></div>` : ""}
+      </div>
+      <section class="section">
+        <div class="section-head"><h2>Stories per day</h2>
+          <button class="btn btn-sm" id="tbl">Show as table</button></div>
+        <p class="muted small" style="margin-top:-8px">Pick up to 4 topics to compare.</p>
+        <div class="chips" id="pick">${names.map(n => `<button class="chip" data-topic="${esc(n)}">${esc(n)}<span class="n">${sum(t.topics[n])}</span></button>`).join("")}</div>
+        <div class="chart-card card" style="margin-top:16px"><div id="legend" class="legend"></div><div id="chart" class="chart"></div></div>
+      </section>`;
+    const draw = () => {
+      document.querySelectorAll("#pick .chip").forEach(c => {
+        const k = picked.indexOf(c.dataset.topic);
+        c.classList.toggle("on", k >= 0);
+        c.style.setProperty("--sw", k >= 0 ? `var(--series-${COLOR_SLOT[c.dataset.topic]})` : "");
+      });
+      document.getElementById("legend").innerHTML = picked.map(n => `<span><i style="background:var(--series-${COLOR_SLOT[n]})"></i>${esc(n)}</span>`).join("");
+      document.getElementById("chart").innerHTML = asTable ? trendTable(t, picked) : "";
+      if (!asTable) lineChart(document.getElementById("chart"), t, picked);
+    };
+    // Colour follows the topic, not its position: each picked topic keeps its slot until removed.
+    const COLOR_SLOT = {};
+    const assign = () => { for (const n of Object.keys(COLOR_SLOT)) if (!picked.includes(n)) delete COLOR_SLOT[n];
+      for (const n of picked) if (!COLOR_SLOT[n]) { const used = Object.values(COLOR_SLOT); COLOR_SLOT[n] = [1, 2, 3, 4].find(s => !used.includes(s)); } };
+    const toggle = n => {
+      if (picked.includes(n)) { if (picked.length > 1) picked = picked.filter(x => x !== n); }
+      else if (picked.length < 4) picked = [...picked, n];
+      else toast("Up to 4 topics at a time");
+      assign(); draw();
+    };
+    document.getElementById("pick").addEventListener("click", e => { const b = e.target.closest("[data-topic]"); if (b) toggle(b.dataset.topic); });
+    $app.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { if (!picked.includes(b.dataset.pick)) toggle(b.dataset.pick); document.getElementById("chart").scrollIntoView({ behavior: "smooth", block: "center" }); });
+    document.getElementById("tbl").onclick = e => { asTable = !asTable; e.target.textContent = asTable ? "Show as chart" : "Show as table"; draw(); };
+    assign(); draw();
+  },
+
   async saved() {
     const list = saved.all();
     $app.innerHTML = `<h1 class="page-title">⭐ Saved for later</h1>
@@ -402,6 +516,47 @@ const pages = {
         <dl class="glossary">${glossary.map(([t, d]) => `<div><dt>${t}</dt><dd>${d}</dd></div>`).join("")}</dl></section>`;
   },
 };
+const sum = a => a.reduce((x, y) => x + y, 0);
+const shortDate = d => new Date(d + "T00:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short" });
+
+function trendTable(t, picked) {
+  const rows = t.dates.map((d, i) => [d, i]).reverse().filter(([, i]) => picked.some(n => t.topics[n][i]) || t.totals[i]);
+  return `<div class="table-wrap"><table class="data"><thead><tr><th>Date</th>${picked.map(n => `<th>${esc(n)}</th>`).join("")}<th>All stories</th></tr></thead>
+    <tbody>${rows.map(([d, i]) => `<tr><td>${shortDate(d)}</td>${picked.map(n => `<td>${t.topics[n][i]}</td>`).join("")}<td>${t.totals[i]}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+function lineChart(el, t, picked) {
+  const W = Math.max(320, el.clientWidth), H = 300, m = { l: 34, r: 16, t: 14, b: 28 };
+  const n = t.dates.length, iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const max = Math.max(4, ...picked.flatMap(p => t.topics[p]));
+  const step = max <= 8 ? 2 : max <= 20 ? 5 : 10, top = Math.ceil(max / step) * step;
+  const x = i => m.l + (i / (n - 1)) * iw, y = v => m.t + ih - (v / top) * ih;
+  const slot = name => document.querySelector(`#pick [data-topic="${CSS.escape(name)}"]`)?.style.getPropertyValue("--sw") || "var(--series-1)";
+  let g = "";
+  for (let v = 0; v <= top; v += step) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" class="grid"/><text x="${m.l - 8}" y="${y(v) + 4}" class="tick" text-anchor="end">${v}</text>`;
+  for (let i = 0; i < n - 4; i += 7) g += `<text x="${x(i)}" y="${H - 8}" class="tick" text-anchor="middle">${shortDate(t.dates[i])}</text>`;
+  g += `<text x="${x(n - 1)}" y="${H - 8}" class="tick" text-anchor="end">Today</text>`;
+  const lines = picked.map(p => `<path d="${t.topics[p].map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("")}" fill="none" stroke="${slot(p)}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`).join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="Stories per day for ${esc(picked.join(", "))}">${g}${lines}
+    <line id="xh" class="crosshair" y1="${m.t}" y2="${m.t + ih}" visibility="hidden"/><g id="dots"></g>
+    <rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" id="hit"/></svg><div class="tip" id="tip" hidden></div>`;
+  const hit = el.querySelector("#hit"), tip = el.querySelector("#tip"), xh = el.querySelector("#xh"), dots = el.querySelector("#dots");
+  const show = ev => {
+    const r = el.querySelector("svg").getBoundingClientRect();
+    const px = (ev.clientX - r.left) * (W / r.width);
+    const i = Math.max(0, Math.min(n - 1, Math.round(((px - m.l) / iw) * (n - 1))));
+    xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("visibility", "visible");
+    dots.innerHTML = picked.map(p => `<circle cx="${x(i)}" cy="${y(t.topics[p][i])}" r="4.5" fill="${slot(p)}" stroke="var(--card)" stroke-width="2"/>`).join("");
+    tip.hidden = false;
+    tip.innerHTML = `<b>${shortDate(t.dates[i])}</b>${[...picked].sort((a, b) => t.topics[b][i] - t.topics[a][i]).map(p => `<div><i style="background:${slot(p)}"></i>${esc(p)}<span>${t.topics[p][i]}</span></div>`).join("")}<div class="muted">All stories<span>${t.totals[i]}</span></div>`;
+    const left = (x(i) / W) * r.width;
+    tip.style.left = `${Math.min(left + 14, r.width - tip.offsetWidth - 4)}px`;
+    if (left + 14 + tip.offsetWidth > r.width) tip.style.left = `${Math.max(0, left - tip.offsetWidth - 14)}px`;
+  };
+  hit.addEventListener("pointermove", show);
+  hit.addEventListener("pointerleave", () => { tip.hidden = true; xh.setAttribute("visibility", "hidden"); dots.innerHTML = ""; });
+}
+
 function confirmClear() { return window.confirm ? window.confirm("Clear your draft? This can't be undone.") : true; }
 
 /* ---------------- router ---------------- */

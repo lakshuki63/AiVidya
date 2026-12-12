@@ -11,7 +11,7 @@ summary: What AiVidya is, what you'll find here, and how to publish your own blo
 
 ## What's here
 
-- **📰 News:** stories from research labs, open-source communities, papers and tech media, refreshed automatically three times a day.
+- **📰 News:** stories from research labs, open-source communities, papers and tech media, refreshed automatically several times a day, plus a daily AI-written briefing and a Trend Radar.
 - **🔥 Trending:** topics that keep coming up in the headlines, so you can see what the AI world is talking about at a glance.
 - **✍️ Blogs & vlogs:** posts written and recorded by learners like you.
 - **🎓 Learn:** a roadmap, free courses and a plain-English glossary.
