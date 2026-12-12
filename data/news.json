@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-12T19:53+05:30",
+ "updated": "2026-12-12T21:05+05:30",
  "sources_ok": [
   "Hugging Face",
-  "Google DeepMind",
   "OpenAI",
   "Google AI",
   "MIT Tech Review",
   "TechCrunch AI",
   "The Verge AI",
   "arXiv cs.AI",
-  "arXiv cs.LG",
-  "Hacker News"
+  "arXiv cs.LG"
  ],
  "sources_failed": [
-  "VentureBeat AI"
+  "Google DeepMind",
+  "VentureBeat AI",
+  "Hacker News"
  ],
  "trending": [
   {
