@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T21:20+05:30",
- "sources_ok": [],
- "sources_failed": [],
+ "updated": "2026-12-12T21:33+05:30",
+ "sources_ok": [
+  "Hugging Face",
+  "OpenAI",
+  "Google AI",
+  "MIT Tech Review",
+  "TechCrunch AI",
+  "The Verge AI",
+  "arXiv cs.AI",
+  "arXiv cs.LG",
+  "Hacker News"
+ ],
+ "sources_failed": [
+  "Google DeepMind",
+  "VentureBeat AI"
+ ],
  "trending": [
   {
    "topic": "AI Agents",
@@ -58,7 +71,7 @@
    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 343 points · 102 comments",
+   "summary": "Discussed on Hacker News · 431 points · 129 comments",
    "published": "2026-12-12T06:09:21+00:00",
    "topics": [],
    "cluster": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
@@ -328,7 +341,7 @@
    "url": "https://arxiv.org/abs/2509.24372",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 214 points · 40 comments",
+   "summary": "Discussed on Hacker News · 215 points · 41 comments",
    "published": "2026-12-11T17:12:56+00:00",
    "topics": [
     "LLMs",
@@ -446,7 +459,7 @@
    "url": "https://openface.co/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 962 points · 185 comments",
+   "summary": "Discussed on Hacker News · 968 points · 184 comments",
    "published": "2026-12-11T08:57:01+00:00",
    "topics": [
     "Open Source"
@@ -487,7 +500,7 @@
    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1126 # Comments: 197",
+   "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1129 # Comments: 197",
    "published": "2026-12-11T05:00:21+00:00",
    "topics": [
     "Open Source"
@@ -501,7 +514,7 @@
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 955 points · 492 comments",
+   "summary": "Discussed on Hacker News · 958 points · 494 comments",
    "published": "2026-12-11T02:39:54+00:00",
    "topics": [
     "Open Source"
@@ -684,7 +697,7 @@
    "url": "https://twitter.com/superalesha/status/2130956967006908910",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 215 points · 196 comments",
+   "summary": "Discussed on Hacker News · 215 points · 197 comments",
    "published": "2026-12-10T18:59:11+00:00",
    "topics": [
     "Open Source"
@@ -710,7 +723,7 @@
    "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 127 points · 88 comments",
+   "summary": "Discussed on Hacker News · 128 points · 88 comments",
    "published": "2026-12-10T18:03:56+00:00",
    "topics": [],
    "cluster": "https://www.youtube.com/watch?v=claxN4oxDuY",
