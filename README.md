@@ -4,7 +4,6 @@
 
 **An AI news, trends and learning platform for students and practitioners.**
 
-*Vidya* (विद्या): Sanskrit for *knowledge*
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)
