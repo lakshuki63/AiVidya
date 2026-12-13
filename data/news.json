@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-12T21:33+05:30",
+ "updated": "2026-12-13T12:00+05:30",
  "sources_ok": [
   "Hugging Face",
+  "Google DeepMind",
   "OpenAI",
   "Google AI",
   "MIT Tech Review",
@@ -12,7 +13,6 @@
   "Hacker News"
  ],
  "sources_failed": [
-  "Google DeepMind",
   "VentureBeat AI"
  ],
  "trending": [
@@ -22,7 +22,7 @@
   },
   {
    "topic": "Chips & Compute",
-   "count": 7
+   "count": 8
   },
   {
    "topic": "Speech & Audio",
@@ -38,11 +38,11 @@
   },
   {
    "topic": "Startups & Funding",
-   "count": 3
+   "count": 4
   },
   {
    "topic": "AI Safety",
-   "count": 2
+   "count": 3
   },
   {
    "topic": "Regulation",
@@ -67,11 +67,79 @@
  ],
  "articles": [
   {
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "published": "2026-12-12T20:50:56+00:00",
+   "topics": [
+    "Startups & Funding"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers…",
+   "published": "2026-12-12T19:13:34+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "published": "2026-12-12T18:00:00+00:00",
+   "topics": [
+    "AI Safety"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "published": "2026-12-12T17:27:55+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours…",
+   "published": "2026-12-12T17:24:57+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "Search smuggling: AI rigs its research to prove its point",
    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 431 points · 129 comments",
+   "summary": "Discussed on Hacker News · 717 points · 200 comments",
    "published": "2026-12-12T06:09:21+00:00",
    "topics": [],
    "cluster": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
@@ -341,7 +409,7 @@
    "url": "https://arxiv.org/abs/2509.24372",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 215 points · 41 comments",
+   "summary": "Discussed on Hacker News · 223 points · 42 comments",
    "published": "2026-12-11T17:12:56+00:00",
    "topics": [
     "LLMs",
@@ -433,7 +501,7 @@
    "url": "https://www.anthropic.com/news/risk-report-updates",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 124 points · 109 comments",
+   "summary": "Discussed on Hacker News · 125 points · 110 comments",
    "published": "2026-12-11T09:13:04+00:00",
    "topics": [
     "AI Safety"
@@ -459,7 +527,7 @@
    "url": "https://openface.co/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 968 points · 184 comments",
+   "summary": "Discussed on Hacker News · 991 points · 182 comments",
    "published": "2026-12-11T08:57:01+00:00",
    "topics": [
     "Open Source"
@@ -488,7 +556,7 @@
    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 243 points · 166 comments",
+   "summary": "Discussed on Hacker News · 244 points · 166 comments",
    "published": "2026-12-11T06:19:26+00:00",
    "topics": [],
    "cluster": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
@@ -500,7 +568,7 @@
    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1129 # Comments: 197",
+   "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1149 # Comments: 200",
    "published": "2026-12-11T05:00:21+00:00",
    "topics": [
     "Open Source"
@@ -514,7 +582,7 @@
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 958 points · 494 comments",
+   "summary": "Discussed on Hacker News · 974 points · 499 comments",
    "published": "2026-12-11T02:39:54+00:00",
    "topics": [
     "Open Source"
@@ -554,7 +622,7 @@
    "url": "https://github.com/BaaRai/ARTEX",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 208 points · 77 comments",
+   "summary": "Discussed on Hacker News · 211 points · 79 comments",
    "published": "2026-12-11T00:31:36+00:00",
    "topics": [],
    "cluster": "https://github.com/BaaRai/ARTEX",
@@ -697,7 +765,7 @@
    "url": "https://twitter.com/superalesha/status/2130956967006908910",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 215 points · 197 comments",
+   "summary": "Discussed on Hacker News · 217 points · 197 comments",
    "published": "2026-12-10T18:59:11+00:00",
    "topics": [
     "Open Source"
