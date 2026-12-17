@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-16T19:05+05:30",
+ "updated": "2026-12-17T21:23+05:30",
  "sources_ok": [
   "Hugging Face",
+  "Google DeepMind",
   "OpenAI",
   "Google AI",
   "MIT Tech Review",
@@ -12,28 +13,27 @@
   "Hacker News"
  ],
  "sources_failed": [
-  "Google DeepMind",
   "VentureBeat AI"
  ],
  "trending": [
   {
    "topic": "AI Agents",
-   "count": 13
+   "count": 17
   },
   {
    "topic": "LLMs",
-   "count": 8
-  },
-  {
-   "topic": "Chips & Compute",
-   "count": 6
-  },
-  {
-   "topic": "Robotics",
-   "count": 4
+   "count": 9
   },
   {
    "topic": "Reasoning",
+   "count": 5
+  },
+  {
+   "topic": "AI Safety",
+   "count": 5
+  },
+  {
+   "topic": "Healthcare AI",
    "count": 4
   },
   {
@@ -41,42 +41,815 @@
    "count": 4
   },
   {
-   "topic": "AI Safety",
+   "topic": "Education",
    "count": 3
+  },
+  {
+   "topic": "Multimodal",
+   "count": 2
+  },
+  {
+   "topic": "RAG & Search",
+   "count": 2
+  },
+  {
+   "topic": "Regulation",
+   "count": 2
+  },
+  {
+   "topic": "Chips & Compute",
+   "count": 2
   },
   {
    "topic": "Coding AI",
-   "count": 3
-  },
-  {
-   "topic": "Speech & Audio",
-   "count": 3
-  },
-  {
-   "topic": "Healthcare AI",
    "count": 2
-  },
-  {
-   "topic": "Education",
-   "count": 2
-  },
-  {
-   "topic": "Open Source",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+   "published": "2026-12-17T15:21:16+00:00",
+   "topics": [
+    "AI Safety",
+    "Healthcare AI"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her…",
+   "published": "2026-12-17T14:41:23+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+   "published": "2026-12-17T14:30:22+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "source": "Google AI",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-17T14:00:00+00:00",
+   "topics": [],
+   "cluster": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
    "source": "The Verge AI",
    "category": "News",
    "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive…",
-   "published": "2026-12-16T13:23:52+00:00",
+   "published": "2026-12-17T10:30:41+00:00",
    "topics": [
     "Speech & Audio"
    ],
    "cluster": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source": "MIT Tech Review",
+   "category": "News",
+   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…",
+   "published": "2026-12-17T09:40:09+00:00",
+   "topics": [],
+   "cluster": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+   "url": "https://arxiv.org/abs/2612.25152",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Reasoning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25152",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Calibrating Agentic LLMs for Clinical Prediction",
+   "url": "https://arxiv.org/abs/2612.25160",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is,…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "AI Agents",
+    "Healthcare AI"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25160",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+   "url": "https://arxiv.org/abs/2612.25177",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Education"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25177",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+   "url": "https://arxiv.org/abs/2612.25198",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25198",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+   "url": "https://arxiv.org/abs/2612.25217",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25217",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+   "url": "https://arxiv.org/abs/2612.25247",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25247",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+   "url": "https://arxiv.org/abs/2612.25282",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25282",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+   "url": "https://arxiv.org/abs/2612.25352",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt,…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25352",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+   "url": "https://arxiv.org/abs/2612.25357",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "Reasoning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25357",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+   "url": "https://arxiv.org/abs/2612.25373",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.25373",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+   "url": "https://arxiv.org/abs/2612.25399",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25399",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+   "url": "https://arxiv.org/abs/2612.25402",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "AI Agents",
+    "RAG & Search"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25402",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Zero Entropy Speculative Decoding",
+   "url": "https://arxiv.org/abs/2612.25280",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "In speculative decoding, a lightweight draft model proposes a sequence of tokens that a target language model then verifies in parallel across the sequence dimension. A key challenge of speculative decoding is the entropy of the…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Coding AI"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25280",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Neural Posterior Inference by Bayesian-Informed Losses",
+   "url": "https://arxiv.org/abs/2612.25367",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates, but accurate inference often requires computationally expensive iterative solvers. We introduce a deterministic…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.25367",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion",
+   "url": "https://arxiv.org/abs/2612.25401",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "The ancestral sampler of a diffusion model draws each reverse step from the posterior of the forward process, with the network's estimate in the place of the clean image. Even with the exact denoiser, this step has the right mean…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "Image & Video Gen"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25401",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
+   "url": "https://arxiv.org/abs/2612.25419",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Recent work proposes that the directions found by the Jacobian lens, called J-space, form a global workspace in language models: a shared representation that many downstream computations read. Because J-space is defined by its…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25419",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
+   "url": "https://arxiv.org/abs/2612.25426",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients,…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.25426",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "A Laboratory Model for Studying a Simplified Transformer",
+   "url": "https://arxiv.org/abs/2612.25429",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "A Transformer used in practice is a complex model with many interacting components. This makes it difficult to understand what each component does and how the model learns to solve a task. To study these questions, we propose a…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.25429",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+   "url": "https://arxiv.org/abs/2612.25436",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Process reward models (PRMs) are commonly employed to provide step-level rewards for training multi-turn LLM agents with reinforcement learning (RL). In this work, we show that process rewards are more effective for RL when…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25436",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+   "url": "https://arxiv.org/abs/2612.25446",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless propagation. Radar and LiDAR provide complementary observations of these conditions,…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "Robotics",
+    "Multimodal"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25446",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Multi-Shift Consensus Distillation for Single-Model Inference",
+   "url": "https://arxiv.org/abs/2612.25458",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Test-time adaptation (TTA) for DHAuDS typically adapts models independently to individual corruption categories, requiring multiple models for multi-category deployment. We propose Multi-Shift Consensus Distillation (MSCD), which…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.25458",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+   "url": "https://arxiv.org/abs/2612.25509",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. When experts produce highly correlated outputs, however, redundancy reduces diversity and degrades prediction quality. Existing…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.25509",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Stable Sample Compression and Recursive Teaching at Finite Littlestone Dimension",
+   "url": "https://arxiv.org/abs/2612.25536",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "For a binary class of VC dimension $d\\ge 1$ and finite Littlestone dimension $\\ell$, we prove a common upper bound of $O(d\\log^3(2+\\ell/d))$ on stable labeled sample compression and, for finite classes, recursive teaching on every…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.25536",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Sixteen electrodes approximate full-vest electrocardiographic imaging in real-world clinical recordings",
+   "url": "https://arxiv.org/abs/2612.25537",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Electrocardiographic imaging (ECGi) maps cardiac activation noninvasively. Accurate maps have required a single-use vest of around 250 electrodes, whose cost, application time and channel loss limit ECGi to specialised centres.…",
+   "published": "2026-12-17T05:00:00+00:00",
+   "topics": [
+    "Healthcare AI"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.25537",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "published": "2026-12-17T04:53:24+00:00",
+   "topics": [
+    "Startups & Funding"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "published": "2026-12-17T01:09:22+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "published": "2026-12-17T00:21:58+00:00",
+   "topics": [
+    "AI Safety"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "Hugging Face",
+   "category": "Open source",
+   "summary": "",
+   "published": "2026-12-17T00:00:00+00:00",
+   "topics": [],
+   "cluster": "https://huggingface.co/blog/smolswarm",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "source": "OpenAI",
+   "category": "Research lab",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "published": "2026-12-17T00:00:00+00:00",
+   "topics": [],
+   "cluster": "https://openai.com/business/customer-stories/perfectted",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through…",
+   "published": "2026-12-16T23:02:25+00:00",
+   "topics": [],
+   "cluster": "https://wisdomtable.ai/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in…",
+   "published": "2026-12-16T22:15:17+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "published": "2026-12-16T22:01:11+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "lead": true,
+   "also": [
+    {
+     "source": "Google DeepMind",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+     "source": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+   ]
+  },
+  {
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "published": "2026-12-16T20:48:54+00:00",
+   "topics": [
+    "AI Safety",
+    "Regulation"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "published": "2026-12-16T20:40:00+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "published": "2026-12-16T20:38:07+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "lead": true,
+   "also": [
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    }
+   ]
+  },
+  {
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let…",
+   "published": "2026-12-16T20:13:54+00:00",
+   "topics": [
+    "Regulation",
+    "Education"
+   ],
+   "cluster": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "lead": true,
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    }
+   ]
+  },
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-16T20:03:38+00:00",
+   "topics": [],
+   "cluster": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "published": "2026-12-16T19:13:34+00:00",
+   "topics": [
+    "AI Agents",
+    "AI Safety",
+    "Startups & Funding"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle…",
+   "published": "2026-12-16T18:36:51+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're…",
+   "published": "2026-12-16T18:00:15+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "lead": false
+  },
+  {
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "published": "2026-12-16T18:00:00+00:00",
+   "topics": [
+    "AI Agents",
+    "Coding AI",
+    "Startups & Funding"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "published": "2026-12-16T17:39:53+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "lead": false
+  },
+  {
+   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+   "url": "https://news.ycombinator.com/item?id=50922488",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all…",
+   "published": "2026-12-16T17:10:35+00:00",
+   "topics": [],
+   "cluster": "https://news.ycombinator.com/item?id=50922488",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 217 points · 218 comments",
+   "published": "2026-12-16T16:24:50+00:00",
+   "topics": [],
+   "cluster": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 574 points · 241 comments",
+   "published": "2026-12-16T16:23:17+00:00",
+   "topics": [],
+   "cluster": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 540 points · 391 comments",
+   "published": "2026-12-16T16:22:03+00:00",
+   "topics": [],
+   "cluster": "https://www.allstate.com/serviceupdate",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "Google DeepMind",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-16T16:00:35+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "lead": false
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "Google AI",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-16T16:00:00+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "lead": false
+  },
+  {
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 607 points · 246 comments",
+   "published": "2026-12-16T15:54:59+00:00",
+   "topics": [],
+   "cluster": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in…",
+   "published": "2026-12-16T15:45:27+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Tech Review",
+   "category": "News",
+   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a…",
+   "published": "2026-12-16T14:00:00+00:00",
+   "topics": [],
+   "cluster": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "source": "MIT Tech Review",
+   "category": "News",
+   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical…",
+   "published": "2026-12-16T13:30:00+00:00",
+   "topics": [],
+   "cluster": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
    "lead": true,
    "also": []
   },
@@ -107,11 +880,23 @@
    "also": []
   },
   {
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face",
+   "category": "Open source",
+   "summary": "",
+   "published": "2026-12-16T12:20:44+00:00",
+   "topics": [],
+   "cluster": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 363 points · 206 comments",
+   "summary": "Discussed on Hacker News · 575 points · 346 comments",
    "published": "2026-12-16T11:02:32+00:00",
    "topics": [],
    "cluster": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
@@ -459,10 +1244,22 @@
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 303 points · 204 comments",
+   "summary": "Discussed on Hacker News · 511 points · 296 comments",
    "published": "2026-12-16T03:26:39+00:00",
    "topics": [],
    "cluster": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face",
+   "category": "Open source",
+   "summary": "",
+   "published": "2026-12-16T00:00:00+00:00",
+   "topics": [],
+   "cluster": "https://huggingface.co/blog/tokenizers-v1-release",
    "lead": true,
    "also": []
   },
@@ -475,6 +1272,18 @@
    "published": "2026-12-16T00:00:00+00:00",
    "topics": [],
    "cluster": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "OpenAI",
+   "category": "Research lab",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "published": "2026-12-16T00:00:00+00:00",
+   "topics": [],
+   "cluster": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "lead": true,
    "also": []
   },
@@ -534,7 +1343,7 @@
    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 312 points · 342 comments",
+   "summary": "Discussed on Hacker News · 399 points · 450 comments",
    "published": "2026-12-15T21:57:34+00:00",
    "topics": [],
    "cluster": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
@@ -641,6 +1450,18 @@
    "also": []
   },
   {
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source": "Google DeepMind",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-15T18:01:30+00:00",
+   "topics": [],
+   "cluster": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
    "source": "Hugging Face",
@@ -656,18 +1477,6 @@
    "also": []
   },
   {
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "published": "2026-12-15T18:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/dynamic-weird-machine-programming",
-   "lead": true,
-   "also": []
-  },
-  {
    "title": "The judgement bubble",
    "url": "https://openai.com/index/the-judgement-bubble",
    "source": "OpenAI",
@@ -676,6 +1485,18 @@
    "published": "2026-12-15T18:00:00+00:00",
    "topics": [],
    "cluster": "https://openai.com/index/the-judgement-bubble",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI",
+   "category": "Research lab",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "published": "2026-12-15T18:00:00+00:00",
+   "topics": [],
+   "cluster": "https://openai.com/index/dynamic-weird-machine-programming",
    "lead": true,
    "also": []
   },
@@ -695,15 +1516,31 @@
   },
   {
    "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "source": "Google DeepMind",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-15T17:53:30+00:00",
+   "topics": [],
+   "cluster": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "lead": true,
+   "also": [
+    {
+     "source": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    }
+   ]
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
    "source": "Google AI",
    "category": "Research lab",
    "summary": "",
    "published": "2026-12-15T17:30:00+00:00",
    "topics": [],
-   "cluster": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "lead": true,
-   "also": []
+   "cluster": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "lead": false
   },
   {
    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
@@ -775,7 +1612,7 @@
    "url": "https://go.dev/blog/llm-era",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 462 points · 168 comments",
+   "summary": "Discussed on Hacker News · 524 points · 199 comments",
    "published": "2026-12-15T14:53:47+00:00",
    "topics": [
     "LLMs"
@@ -865,6 +1702,18 @@
    "also": []
   },
   {
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "source": "Google DeepMind",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-15T09:55:26+00:00",
+   "topics": [],
+   "cluster": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "AI taught robots to think. Now they need to learn to move.",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "source": "MIT Tech Review",
@@ -909,7 +1758,7 @@
    "url": "https://nu-mcp.nubank.com.br/?lang=en",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 129 points · 64 comments",
+   "summary": "Discussed on Hacker News · 132 points · 64 comments",
    "published": "2026-12-15T01:24:02+00:00",
    "topics": [
     "AI Agents"
@@ -961,7 +1810,7 @@
    "url": "https://twitter.com/paulg/status/2132515722815316160",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 330 points · 564 comments",
+   "summary": "Discussed on Hacker News · 337 points · 594 comments",
    "published": "2026-12-14T18:25:33+00:00",
    "topics": [],
    "cluster": "https://twitter.com/paulg/status/2132515722815316160",
@@ -1086,6 +1935,18 @@
    "also": []
   },
   {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "source": "OpenAI",
+   "category": "Research lab",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "published": "2026-12-14T00:00:00+00:00",
+   "topics": [],
+   "cluster": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "How teams across MIXI build software with Codex",
    "url": "https://openai.com/business/customer-stories/mixi-codex",
    "source": "OpenAI",
@@ -1096,18 +1957,6 @@
     "Robotics"
    ],
    "cluster": "https://openai.com/business/customer-stories/mixi-codex",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-   "published": "2026-12-14T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "lead": true,
    "also": []
   },
@@ -1216,834 +2065,6 @@
     "Chips & Compute"
    ],
    "cluster": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 717 points · 200 comments",
-   "published": "2026-12-12T06:09:21+00:00",
-   "topics": [],
-   "cluster": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-   "url": "https://arxiv.org/abs/2612.15599",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.15599",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-   "url": "https://arxiv.org/abs/2612.15625",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.15625",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-   "url": "https://arxiv.org/abs/2612.15631",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [
-    "Multimodal",
-    "Speech & Audio"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.15631",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-   "url": "https://arxiv.org/abs/2612.15677",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.15677",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-   "url": "https://arxiv.org/abs/2612.15697",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [
-    "AI Agents",
-    "Speech & Audio"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.15697",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-   "url": "https://arxiv.org/abs/2612.15820",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.15820",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-   "url": "https://arxiv.org/abs/2612.15841",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "AI Safety",
-    "Coding AI"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.15841",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Personal Agent Market with Verification",
-   "url": "https://arxiv.org/abs/2612.15861",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.15861",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-   "url": "https://arxiv.org/abs/2612.15896",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods mainly rely on heuristic aggregation, implicitly assuming that majority…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "AI Agents",
-    "Reasoning"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.15896",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Agentic Skill Attribution via Causal Graph Discovery",
-   "url": "https://arxiv.org/abs/2612.15898",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "AI Agents"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.15898",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Can Weight-Space Programming Misalign LLMs?",
-   "url": "https://arxiv.org/abs/2612.15908",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "AI Agents"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.15908",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
-   "url": "https://arxiv.org/abs/2612.15929",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Industrial-scale recommendation systems commonly employ multi-stage ranking architectures, progressing from coarse retrieval to fine-grained scoring. However, as the candidate corpus expands, driven by automated creation and…",
-   "published": "2026-12-12T05:00:00+00:00",
-   "topics": [
-    "RAG & Search"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.15929",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-   "published": "2026-12-12T00:11:21+00:00",
-   "topics": [
-    "Robotics"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with…",
-   "published": "2026-12-11T23:13:05+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the…",
-   "published": "2026-12-11T22:14:33+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can…",
-   "published": "2026-12-11T21:05:42+00:00",
-   "topics": [
-    "Speech & Audio"
-   ],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-   "published": "2026-12-11T20:57:05+00:00",
-   "topics": [
-    "Chips & Compute"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-   "published": "2026-12-11T19:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Why dim software factories are the way forward",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "source": "MIT Tech Review",
-   "category": "News",
-   "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s…",
-   "published": "2026-12-11T18:23:07+00:00",
-   "topics": [],
-   "cluster": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and…",
-   "published": "2026-12-11T17:44:06+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-   "url": "https://arxiv.org/abs/2509.24372",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 223 points · 42 comments",
-   "published": "2026-12-11T17:12:56+00:00",
-   "topics": [
-    "LLMs",
-    "Fine-tuning"
-   ],
-   "cluster": "https://arxiv.org/abs/2509.24372",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-   "published": "2026-12-11T16:10:27+00:00",
-   "topics": [
-    "Chips & Compute",
-    "Startups & Funding"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-   "published": "2026-12-11T16:05:06+00:00",
-   "topics": [
-    "Healthcare AI"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Jensen Huang had another bad day in Congress",
-   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-   "published": "2026-12-11T15:59:27+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Ask HN: Technical books for learning AI?",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points:…",
-   "published": "2026-12-11T15:57:15+00:00",
-   "topics": [],
-   "cluster": "https://news.ycombinator.com/item?id=50854831",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Easing power grid congestion",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "source": "Google DeepMind",
-   "category": "Research lab",
-   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-   "published": "2026-12-11T14:59:34+00:00",
-   "topics": [],
-   "cluster": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their…",
-   "published": "2026-12-11T14:24:25+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 125 points · 110 comments",
-   "published": "2026-12-11T09:13:04+00:00",
-   "topics": [
-    "AI Safety"
-   ],
-   "cluster": "https://www.anthropic.com/news/risk-report-updates",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "After outcry, Chamberlain decides it doesn’t own your data",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But…",
-   "published": "2026-12-11T09:07:13+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "url": "https://openface.co/",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 991 points · 182 comments",
-   "published": "2026-12-11T08:57:01+00:00",
-   "topics": [
-    "Open Source"
-   ],
-   "cluster": "https://openface.co/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-   "published": "2026-12-11T07:41:20+00:00",
-   "topics": [
-    "AI Agents",
-    "Startups & Funding"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "How to make real pixel art games with AI",
-   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 244 points · 166 comments",
-   "published": "2026-12-11T06:19:26+00:00",
-   "topics": [],
-   "cluster": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Is your son an open source AI hacker?",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1149 # Comments: 200",
-   "published": "2026-12-11T05:00:21+00:00",
-   "topics": [
-    "Open Source"
-   ],
-   "cluster": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 974 points · 499 comments",
-   "published": "2026-12-11T02:39:54+00:00",
-   "topics": [
-    "Open Source"
-   ],
-   "cluster": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "The minimalist phones are starting to figure it out",
-   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light…",
-   "published": "2026-12-11T01:02:05+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-   "published": "2026-12-11T00:55:42+00:00",
-   "topics": [
-    "Chips & Compute"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Artex: AI autonomous penetration testing system",
-   "url": "https://github.com/BaaRai/ARTEX",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 211 points · 79 comments",
-   "published": "2026-12-11T00:31:36+00:00",
-   "topics": [],
-   "cluster": "https://github.com/BaaRai/ARTEX",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "source": "Hugging Face",
-   "category": "Open source",
-   "summary": "",
-   "published": "2026-12-11T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://huggingface.co/blog/training-swarms-part-2",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "source": "Hugging Face",
-   "category": "Open source",
-   "summary": "",
-   "published": "2026-12-11T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://huggingface.co/blog/hf-s3ream",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-   "published": "2026-12-11T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Meta’s Muse Charm is a little too cute",
-   "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-   "published": "2026-12-10T22:08:20+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the…",
-   "published": "2026-12-10T21:59:56+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems…",
-   "published": "2026-12-10T21:28:16+00:00",
-   "topics": [
-    "Regulation",
-    "Chips & Compute"
-   ],
-   "cluster": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "lead": true,
-   "also": [
-    {
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-    }
-   ]
-  },
-  {
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-   "published": "2026-12-10T21:20:03+00:00",
-   "topics": [
-    "Chips & Compute"
-   ],
-   "cluster": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "lead": false
-  },
-  {
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-   "published": "2026-12-10T21:14:59+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Google’s new Gemini transcription models are built right into the app",
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms,…",
-   "published": "2026-12-10T19:46:23+00:00",
-   "topics": [
-    "Speech & Audio"
-   ],
-   "cluster": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "The Open Data Behind Nemotron Models",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "source": "Hugging Face",
-   "category": "Open source",
-   "summary": "",
-   "published": "2026-12-10T19:15:09+00:00",
-   "topics": [],
-   "cluster": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-   "url": "https://twitter.com/superalesha/status/2130956967006908910",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 217 points · 197 comments",
-   "published": "2026-12-10T18:59:11+00:00",
-   "topics": [
-    "Open Source"
-   ],
-   "cluster": "https://twitter.com/superalesha/status/2130956967006908910",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-   "published": "2026-12-10T18:49:39+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-   "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 128 points · 88 comments",
-   "published": "2026-12-10T18:03:56+00:00",
-   "topics": [],
-   "cluster": "https://www.youtube.com/watch?v=claxN4oxDuY",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "source": "Google DeepMind",
-   "category": "Research lab",
-   "summary": "",
-   "published": "2026-12-10T17:06:40+00:00",
-   "topics": [
-    "Speech & Audio"
-   ],
-   "cluster": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "New updates to SynthID Detector",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "source": "Google AI",
-   "category": "Research lab",
-   "summary": "",
-   "published": "2026-12-10T17:00:00+00:00",
-   "topics": [],
-   "cluster": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Playground is expanding to more countries and languages around the world.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "source": "Google AI",
-   "category": "Research lab",
-   "summary": "",
-   "published": "2026-12-10T17:00:00+00:00",
-   "topics": [],
-   "cluster": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Search Live adds new visual responses for your voice conversations.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "source": "Google AI",
-   "category": "Research lab",
-   "summary": "",
-   "published": "2026-12-10T17:00:00+00:00",
-   "topics": [
-    "Speech & Audio"
-   ],
-   "cluster": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-   "published": "2026-12-10T16:39:55+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-   "url": "https://news.ycombinator.com/item?id=50840177",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL:…",
-   "published": "2026-12-10T16:14:23+00:00",
-   "topics": [
-    "Startups & Funding"
-   ],
-   "cluster": "https://news.ycombinator.com/item?id=50840177",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Our work with the Farm Bureau to support U.S. farmers",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "source": "Google AI",
-   "category": "Research lab",
-   "summary": "",
-   "published": "2026-12-10T16:00:00+00:00",
-   "topics": [],
-   "cluster": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-   "published": "2026-12-10T16:00:00+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "source": "Hugging Face",
-   "category": "Open source",
-   "summary": "",
-   "published": "2026-12-10T15:05:52+00:00",
-   "topics": [],
-   "cluster": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-   "published": "2026-12-10T15:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/investing-in-san-francisco-housing",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-   "published": "2026-12-10T14:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/honoring-human-rights-defenders",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "source": "Google DeepMind",
-   "category": "Research lab",
-   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-   "published": "2026-12-10T13:59:25+00:00",
-   "topics": [],
-   "cluster": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "lead": true,
    "also": []
   }
