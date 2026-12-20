@@ -1,0 +1,1082 @@
+[
+ {
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-18T05:00:13+00:00",
+  "topics": [
+   "Chips & Compute"
+  ],
+  "cluster": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-18T00:00:00+00:00",
+  "topics": [
+   "AI Agents",
+   "Reasoning",
+   "Fine-tuning"
+  ],
+  "cluster": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-17T19:24:18+00:00",
+  "topics": [],
+  "cluster": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-17T17:52:43+00:00",
+  "topics": [],
+  "cluster": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-17T00:00:00+00:00",
+  "topics": [],
+  "cluster": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-17T00:00:00+00:00",
+  "topics": [],
+  "cluster": "https://huggingface.co/blog/smolswarm",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Hugging Face Memo Series",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-16T12:20:44+00:00",
+  "topics": [],
+  "cluster": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-16T00:00:00+00:00",
+  "topics": [],
+  "cluster": "https://huggingface.co/blog/tokenizers-v1-release",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-15T15:47:52+00:00",
+  "topics": [
+   "Robotics"
+  ]
+ },
+ {
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-15T15:13:08+00:00",
+  "topics": []
+ },
+ {
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-15T00:00:00+00:00",
+  "topics": []
+ },
+ {
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "source": "Hugging Face",
+  "category": "Open source",
+  "summary": "",
+  "published": "2026-12-15T00:00:00+00:00",
+  "topics": [
+   "Speech & Audio"
+  ]
+ },
+ {
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-16T20:03:38+00:00",
+  "topics": [],
+  "cluster": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-16T16:00:35+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "lead": false
+ },
+ {
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-15T18:01:30+00:00",
+  "topics": [],
+  "cluster": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-15T17:53:30+00:00",
+  "topics": []
+ },
+ {
+  "title": "Gemini Decision 2: A frontier decision model",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-15T09:55:26+00:00",
+  "topics": []
+ },
+ {
+  "title": "Easing power grid congestion",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+  "published": "2026-12-11T14:59:34+00:00",
+  "topics": []
+ },
+ {
+  "title": "Accurate, robust transcription for real-world audio",
+  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-10T17:06:40+00:00",
+  "topics": [
+   "Speech & Audio"
+  ]
+ },
+ {
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+  "published": "2026-12-10T13:59:25+00:00",
+  "topics": []
+ },
+ {
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-08T14:20:38+00:00",
+  "topics": []
+ },
+ {
+  "title": "Introducing Gemini Helium",
+  "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-08T14:20:38+00:00",
+  "topics": []
+ },
+ {
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-01T17:01:46+00:00",
+  "topics": []
+ },
+ {
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "source": "Google DeepMind",
+  "category": "Research lab",
+  "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+  "published": "2026-12-01T16:58:29+00:00",
+  "topics": []
+ },
+ {
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+  "published": "2026-12-18T11:30:00+00:00",
+  "topics": [
+   "AI Agents"
+  ],
+  "cluster": "https://openai.com/index/human-oversight-of-ai-research",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "How we built Intelligent UI in ChatGPT",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+  "published": "2026-12-18T08:00:00+00:00",
+  "topics": [],
+  "cluster": "https://openai.com/index/how-we-built-intelligent-ui",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+  "published": "2026-12-18T08:00:00+00:00",
+  "topics": [],
+  "cluster": "https://openai.com/index/introducing-gpt-live-1-2",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "published": "2026-12-18T00:00:00+00:00",
+  "topics": [],
+  "cluster": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "published": "2026-12-18T00:00:00+00:00",
+  "topics": [
+   "Startups & Funding"
+  ],
+  "cluster": "https://openai.com/business/customer-stories/qodo",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Market beyond your means",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+  "published": "2026-12-18T00:00:00+00:00",
+  "topics": [],
+  "cluster": "https://openai.com/index/market-beyond-your-means",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "From better models to faster inference with Etched",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+  "published": "2026-12-18T00:00:00+00:00",
+  "topics": [
+   "Chips & Compute"
+  ],
+  "cluster": "https://openai.com/index/faster-inference-with-etched",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+  "published": "2026-12-17T17:00:00+00:00",
+  "topics": [],
+  "cluster": "https://openai.com/index/global-post-election-report",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+  "published": "2026-12-17T00:00:00+00:00",
+  "topics": [],
+  "cluster": "https://openai.com/business/customer-stories/perfectted",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+  "published": "2026-12-16T00:00:00+00:00",
+  "topics": [],
+  "cluster": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+  "published": "2026-12-16T00:00:00+00:00",
+  "topics": [],
+  "cluster": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "source": "OpenAI",
+  "category": "Research lab",
+  "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+  "published": "2026-12-15T18:00:00+00:00",
+  "topics": []
+ },
+ {
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-18T16:00:00+00:00",
+  "topics": [
+   "AI Agents"
+  ],
+  "cluster": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-17T17:00:00+00:00",
+  "topics": [],
+  "cluster": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-17T17:00:00+00:00",
+  "topics": [],
+  "cluster": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "What artists taught us about creative tools in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-17T14:00:00+00:00",
+  "topics": [],
+  "cluster": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-16T16:00:00+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "lead": false
+ },
+ {
+  "title": "A more helpful creative agent in Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-15T18:00:00+00:00",
+  "topics": [
+   "AI Agents"
+  ]
+ },
+ {
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-15T17:30:00+00:00",
+  "topics": []
+ },
+ {
+  "title": "How scientists really use AI, according to new data",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-15T15:00:00+00:00",
+  "topics": []
+ },
+ {
+  "title": "3 things we learned from 60 million AI interactions",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-15T14:00:00+00:00",
+  "topics": []
+ },
+ {
+  "title": "New updates to SynthID Detector",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-10T17:00:00+00:00",
+  "topics": []
+ },
+ {
+  "title": "Playground is expanding to more countries and languages around the world.",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-10T17:00:00+00:00",
+  "topics": []
+ },
+ {
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "source": "Google AI",
+  "category": "Research lab",
+  "summary": "",
+  "published": "2026-12-10T17:00:00+00:00",
+  "topics": [
+   "Speech & Audio"
+  ]
+ },
+ {
+  "title": "These 10 charts show what changed in AI in 2026",
+  "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…",
+  "published": "2026-12-17T09:40:09+00:00",
+  "topics": [],
+  "cluster": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Bots have taken over the internet. The data confirms it",
+  "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a…",
+  "published": "2026-12-16T14:00:00+00:00",
+  "topics": [],
+  "cluster": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Modernizing enterprise infrastructure for AI",
+  "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical…",
+  "published": "2026-12-16T13:30:00+00:00",
+  "topics": [],
+  "cluster": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Making data security an advantage in the AI era",
+  "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental…",
+  "published": "2026-12-16T13:00:00+00:00",
+  "topics": [],
+  "cluster": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "AI taught robots to think. Now they need to learn to move.",
+  "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the…",
+  "published": "2026-12-15T08:24:23+00:00",
+  "topics": [
+   "Robotics"
+  ]
+ },
+ {
+  "title": "We might be easier to clone than we think",
+  "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on…",
+  "published": "2026-12-14T18:07:49+00:00",
+  "topics": []
+ },
+ {
+  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+  "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of…",
+  "published": "2026-12-14T10:00:00+00:00",
+  "topics": [
+   "Healthcare AI",
+   "Startups & Funding"
+  ]
+ },
+ {
+  "title": "Why dim software factories are the way forward",
+  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s…",
+  "published": "2026-12-11T18:23:07+00:00",
+  "topics": []
+ },
+ {
+  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a…",
+  "published": "2026-12-09T14:54:05+00:00",
+  "topics": []
+ },
+ {
+  "title": "Fraud prevention as a catalyst for growth",
+  "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+  "source": "MIT Tech Review",
+  "category": "News",
+  "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process…",
+  "published": "2026-12-09T14:22:13+00:00",
+  "topics": []
+ },
+ {
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "published": "2026-12-19T20:43:28+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+  "published": "2026-12-19T20:05:57+00:00",
+  "topics": [
+   "AI Safety"
+  ],
+  "cluster": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+  "published": "2026-12-18T23:43:27+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+  "published": "2026-12-18T22:19:44+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+  "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+  "published": "2026-12-18T20:48:26+00:00",
+  "topics": [
+   "AI Safety"
+  ],
+  "cluster": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "OpenAI adds live video chat to ChatGPT",
+  "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+  "published": "2026-12-18T16:00:00+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Thinking Machines launches its real-time AI model in limited preview",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+  "published": "2026-12-18T01:32:25+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+  "published": "2026-12-18T01:02:00+00:00",
+  "topics": [
+   "Startups & Funding"
+  ],
+  "cluster": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+  "published": "2026-12-17T22:16:36+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+  "published": "2026-12-17T20:58:38+00:00",
+  "topics": [
+   "Startups & Funding"
+  ],
+  "cluster": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+  "published": "2026-12-17T20:52:29+00:00",
+  "topics": [
+   "Chips & Compute"
+  ],
+  "cluster": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+  "published": "2026-12-17T19:55:41+00:00",
+  "topics": [
+   "Chips & Compute"
+  ],
+  "cluster": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the…",
+  "published": "2026-12-20T11:59:15+00:00",
+  "topics": [],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "The year AI got better, and the backlash got worse",
+  "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the…",
+  "published": "2026-12-20T00:06:08+00:00",
+  "topics": [
+   "AI Agents"
+  ],
+  "cluster": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Of course AI can’t make GTA VI",
+  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully…",
+  "published": "2026-12-19T00:45:16+00:00",
+  "topics": [
+   "Education"
+  ],
+  "cluster": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Our favorite Installer things of 2026",
+  "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers…",
+  "published": "2026-12-19T18:42:05+00:00",
+  "topics": [],
+  "cluster": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least…",
+  "published": "2026-12-18T23:04:08+00:00",
+  "topics": [
+   "Speech & Audio"
+  ],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these…",
+  "published": "2026-12-18T22:37:33+00:00",
+  "topics": [
+   "Regulation",
+   "Startups & Funding"
+  ],
+  "cluster": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do…",
+  "published": "2026-12-18T13:00:03+00:00",
+  "topics": [
+   "AI Agents"
+  ],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of…",
+  "published": "2026-12-18T02:01:55+00:00",
+  "topics": [
+   "Regulation",
+   "Chips & Compute"
+  ],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Congress found a guy they’re madder at than Jensen Huang",
+  "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.…",
+  "published": "2026-12-17T21:56:23+00:00",
+  "topics": [
+   "Chips & Compute"
+  ],
+  "cluster": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an…",
+  "published": "2026-12-18T00:37:57+00:00",
+  "topics": [],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Cancel Claude and Keep AI Research Open",
+  "url": "https://dumpclaude.com/",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 268 points · 63 comments",
+  "published": "2026-12-19T21:29:21+00:00",
+  "topics": [],
+  "cluster": "https://dumpclaude.com/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 792 points · 809 comments",
+  "published": "2026-12-19T01:45:19+00:00",
+  "topics": [],
+  "cluster": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+  "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 160 points · 251 comments",
+  "published": "2026-12-18T20:30:37+00:00",
+  "topics": [],
+  "cluster": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+  "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 121 points · 64 comments",
+  "published": "2026-12-18T18:16:57+00:00",
+  "topics": [],
+  "cluster": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Ask HN: What is the point of LICENCE in the AI age?",
+  "url": "https://news.ycombinator.com/item?id=50954030",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL:…",
+  "published": "2026-12-18T16:59:32+00:00",
+  "topics": [],
+  "cluster": "https://news.ycombinator.com/item?id=50954030",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Lies, damned lies, and AI benchmarks",
+  "url": "https://hamel.dev/blog/posts/benchmarks/",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 550 points · 194 comments",
+  "published": "2026-12-18T08:44:07+00:00",
+  "topics": [
+   "Benchmarks"
+  ],
+  "cluster": "https://hamel.dev/blog/posts/benchmarks/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "AI companies said the quiet part out loud",
+  "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 142 points · 221 comments",
+  "published": "2026-12-17T21:33:07+00:00",
+  "topics": [],
+  "cluster": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "If AI takes all the jobs, what will people do all day?",
+  "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 183 points · 518 comments",
+  "published": "2026-12-17T13:40:46+00:00",
+  "topics": [],
+  "cluster": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "url": "https://wisdomtable.ai/",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through…",
+  "published": "2026-12-16T23:02:25+00:00",
+  "topics": [],
+  "cluster": "https://wisdomtable.ai/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+  "url": "https://news.ycombinator.com/item?id=50922488",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all…",
+  "published": "2026-12-16T17:10:35+00:00",
+  "topics": [],
+  "cluster": "https://news.ycombinator.com/item?id=50922488",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+  "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 222 points · 232 comments",
+  "published": "2026-12-16T16:24:50+00:00",
+  "topics": [],
+  "cluster": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "AI undermines decades of research on effective problem solving",
+  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 631 points · 271 comments",
+  "published": "2026-12-16T16:23:17+00:00",
+  "topics": [],
+  "cluster": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "lead": true,
+  "also": []
+ }
+]
