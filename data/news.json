@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:48+05:30",
+ "updated": "2026-12-21T15:31+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -18,54 +18,537 @@
  "trending": [
   {
    "topic": "AI Agents",
-   "count": 15
+   "count": 10
   },
   {
    "topic": "LLMs",
-   "count": 7
+   "count": 9
   },
   {
    "topic": "Chips & Compute",
-   "count": 7
-  },
-  {
-   "topic": "Startups & Funding",
-   "count": 5
-  },
-  {
-   "topic": "AI Safety",
-   "count": 4
+   "count": 9
   },
   {
    "topic": "Reasoning",
-   "count": 3
+   "count": 6
   },
   {
-   "topic": "Healthcare AI",
+   "topic": "Startups & Funding",
+   "count": 6
+  },
+  {
+   "topic": "AI Safety",
    "count": 3
   },
   {
    "topic": "Regulation",
-   "count": 2
+   "count": 3
   },
   {
    "topic": "Coding AI",
    "count": 2
   },
   {
-   "topic": "Speech & Audio",
-   "count": 2
+   "topic": "Multimodal",
+   "count": 1
   },
   {
-   "topic": "Education",
-   "count": 2
+   "topic": "Image & Video Gen",
+   "count": 1
   },
   {
-   "topic": "Robotics",
+   "topic": "RAG & Search",
+   "count": 1
+  },
+  {
+   "topic": "Fine-tuning",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+   "url": "https://arxiv.org/abs/2612.29581",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29581",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+   "url": "https://arxiv.org/abs/2612.29645",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "AI Agents",
+    "Chips & Compute"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29645",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+   "url": "https://arxiv.org/abs/2612.29654",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.29654",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+   "url": "https://arxiv.org/abs/2612.29685",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29685",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+   "url": "https://arxiv.org/abs/2612.29693",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "RAG & Search"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29693",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+   "url": "https://arxiv.org/abs/2612.29697",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "Multimodal"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29697",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Encoding Move Recommendations using Hanabi Hints",
+   "url": "https://arxiv.org/abs/2612.29698",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "Coding AI"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29698",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+   "url": "https://arxiv.org/abs/2612.29743",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.29743",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+   "url": "https://arxiv.org/abs/2612.29747",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Reasoning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29747",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+   "url": "https://arxiv.org/abs/2612.29759",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "Reasoning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29759",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+   "url": "https://arxiv.org/abs/2612.29776",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29776",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+   "url": "https://arxiv.org/abs/2612.29781",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "AI Agents",
+    "Reasoning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29781",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+   "url": "https://arxiv.org/abs/2612.29452",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Reasoning",
+    "Startups & Funding"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29452",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+   "url": "https://arxiv.org/abs/2612.29460",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs. But these gating mechanisms frequently suffer from expert collapse,…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29460",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
+   "url": "https://arxiv.org/abs/2612.29461",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.29461",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+   "url": "https://arxiv.org/abs/2612.29462",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes. With keys, step sizes, and query held fixed, the state is additive…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.29462",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+   "url": "https://arxiv.org/abs/2612.29482",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.29482",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+   "url": "https://arxiv.org/abs/2612.29491",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29491",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+   "url": "https://arxiv.org/abs/2612.29495",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Chips & Compute"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29495",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Post-training World Models for Control",
+   "url": "https://arxiv.org/abs/2612.29520",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space. Yet JEPA WMs are never trained for planning itself, so prior works focusing on downstream…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.29520",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
+   "url": "https://arxiv.org/abs/2612.29573",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.29573",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+   "url": "https://arxiv.org/abs/2612.29580",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Reasoning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29580",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
+   "url": "https://arxiv.org/abs/2612.29594",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.29594",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
+   "url": "https://arxiv.org/abs/2612.29596",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong…",
+   "published": "2026-12-21T05:00:00+00:00",
+   "topics": [
+    "Image & Video Gen"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.29596",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\"…",
+   "published": "2026-12-21T02:08:49+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 262 points · 155 comments",
+   "published": "2026-12-21T01:58:31+00:00",
+   "topics": [],
+   "cluster": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 181 points · 113 comments",
+   "published": "2026-12-21T01:45:19+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 546 points · 121 comments",
+   "published": "2026-12-21T01:30:52+00:00",
+   "topics": [],
+   "cluster": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "published": "2026-12-21T01:00:00+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 559 points · 208 comments",
+   "published": "2026-12-21T00:41:17+00:00",
+   "topics": [
+    "Regulation"
+   ],
+   "cluster": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the…",
+   "published": "2026-12-20T23:34:02+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "\"If it replaces human creativity, then there's a problem.\"",
+   "published": "2026-12-20T21:48:42+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "The House could take up the bill on Monday.",
+   "published": "2026-12-20T21:05:06+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "published": "2026-12-20T17:26:34+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "published": "2026-12-20T16:10:00+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Ask HN: Future of AI?",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL:…",
+   "published": "2026-12-20T14:12:38+00:00",
+   "topics": [
+    "Startups & Funding"
+   ],
+   "cluster": "https://news.ycombinator.com/item?id=50977135",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -79,25 +562,11 @@
    "also": []
   },
   {
-   "title": "The year AI got better, and the backlash got worse",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the…",
-   "published": "2026-12-20T00:06:08+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "lead": true,
-   "also": []
-  },
-  {
    "title": "Cancel Claude and Keep AI Research Open",
    "url": "https://dumpclaude.com/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 268 points · 63 comments",
+   "summary": "Discussed on Hacker News · 283 points · 63 comments",
    "published": "2026-12-19T21:29:21+00:00",
    "topics": [],
    "cluster": "https://dumpclaude.com/",
@@ -147,7 +616,7 @@
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 792 points · 809 comments",
+   "summary": "Discussed on Hacker News · 815 points · 824 comments",
    "published": "2026-12-19T01:45:19+00:00",
    "topics": [],
    "cluster": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -240,7 +709,7 @@
    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 160 points · 251 comments",
+   "summary": "Discussed on Hacker News · 162 points · 251 comments",
    "published": "2026-12-18T20:30:37+00:00",
    "topics": [],
    "cluster": "https://twitter.com/NeelNanda5/status/2134011578966216936",
@@ -252,7 +721,7 @@
    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 121 points · 64 comments",
+   "summary": "Discussed on Hacker News · 122 points · 64 comments",
    "published": "2026-12-18T18:16:57+00:00",
    "topics": [],
    "cluster": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
@@ -1591,469 +2060,6 @@
    "published": "2026-12-16T05:00:00+00:00",
    "topics": [],
    "cluster": "https://arxiv.org/abs/2612.23020",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-   "url": "https://arxiv.org/abs/2612.23041",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating arbitrary text. Yet modern…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "Multimodal",
-    "Reasoning",
-    "Healthcare AI"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23041",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
-   "url": "https://arxiv.org/abs/2612.23085",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Most language-model reasoning methods have the model write. We ask how far a frozen 4B decision model, which returns only a calibrated distribution over caller-supplied options and generates no text, can solve multi-step…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "Reasoning"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23085",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
-   "url": "https://arxiv.org/abs/2612.23123",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such as number sequences, but the transfer typically requires more than 10k unique rows of data. We ask…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "Education"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23123",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
-   "url": "https://arxiv.org/abs/2612.23208",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Fraud systems compress boosted tree ensembles to reduce scoring cost, but analysts can review only a small fraction of incoming transactions. Compression is often assessed by label agreement or the area under the receiver…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.23208",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
-   "url": "https://arxiv.org/abs/2612.23274",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "In this paper, we focus on qualitative temporal sequences of topological information about constant-size moving regions and on the multi-algebra framework from which it is de- fined. We start by identifying properties to simplify…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.23274",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
-   "url": "https://arxiv.org/abs/2612.23039",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Constraint Acquisition and Mathematical Programming (MP) model mining from domain knowledge artifacts have been reported in ways that are hard to compare and reproduce. This is due to the absence of broadly accepted experimental…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "Benchmarks"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23039",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
-   "url": "https://arxiv.org/abs/2612.23073",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.23073",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Deep Latent State Propagation for Autoregressive Transformers",
-   "url": "https://arxiv.org/abs/2612.23076",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.23076",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution",
-   "url": "https://arxiv.org/abs/2612.23077",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Adaptive optimizers set each weight's step size from a second-moment estimate of its gradient. We study a different signal: the weight's own position in its tensor. GaussW keeps a single momentum buffer, normalises the momentum to…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.23077",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
-   "url": "https://arxiv.org/abs/2612.23079",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Deep learning requires large volumes of training data, which are often distributively acquired across edge devices, IoT sensors, and other data-generating or collecting clients. To alleviate the substantial communication overhead…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "Startups & Funding"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23079",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Length Feedback and Reversed Sample Rankings in Direct Preference Optimization",
-   "url": "https://arxiv.org/abs/2612.23080",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Even when its inputs distinguish flipped from intact preference pairs, a meta-learner may assign more weight to the flips. We observe this reversal in direct preference optimization (DPO) for summarization under injected label…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.23080",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
-   "url": "https://arxiv.org/abs/2612.23081",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "Chips & Compute"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23081",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Can a weight editor still identify its target after quantization?",
-   "url": "https://arxiv.org/abs/2612.23086",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "A language model can keep every tested answer after compression while losing the information a particular editor needs to decide whom to update. We study corrections that identify an employee by a previous assignment. A valid move…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23086",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
-   "url": "https://arxiv.org/abs/2612.23087",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "Chips & Compute",
-    "Coding AI"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23087",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
-   "url": "https://arxiv.org/abs/2612.23088",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "Reasoning"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23088",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders",
-   "url": "https://arxiv.org/abs/2612.23168",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Knowledge distillation is a widely adopted technique that allows us to efficiently produce cheaper but capable student models from expensive-to-deploy teacher models. However, this can induce a side effect where the student…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [
-    "Education"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.23168",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
-   "url": "https://arxiv.org/abs/2612.23184",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Logic gate networks run fast at inference with multiplier-free bitwise operations, yet training them typically relies on floating-point optimization. Continuous relaxations can require tens of gigabytes of memory at million-gate…",
-   "published": "2026-12-16T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.23184",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Muse app will be available only on iOS in India at launch",
-   "published": "2026-12-16T03:42:00+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI attack tools are making margin calls on tech debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 511 points · 296 comments",
-   "published": "2026-12-16T03:26:39+00:00",
-   "topics": [],
-   "cluster": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "source": "Hugging Face",
-   "category": "Open source",
-   "summary": "",
-   "published": "2026-12-16T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://huggingface.co/blog/tokenizers-v1-release",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "published": "2026-12-16T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-   "published": "2026-12-16T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "published": "2026-12-15T23:48:41+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "published": "2026-12-15T23:35:00+00:00",
-   "topics": [
-    "AI Safety",
-    "Startups & Funding"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Gemini’s computer use is now free on Mac",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF…",
-   "published": "2026-12-15T23:20:39+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according…",
-   "published": "2026-12-15T22:54:44+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI was cheap until we couldn't work without it",
-   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 399 points · 450 comments",
-   "published": "2026-12-15T21:57:34+00:00",
-   "topics": [],
-   "cluster": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "published": "2026-12-15T21:34:10+00:00",
-   "topics": [
-    "Open Source",
-    "Chips & Compute"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-   "published": "2026-12-15T20:49:47+00:00",
-   "topics": [
-    "AI Agents",
-    "Coding AI"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI is getting smarter — and better at hiding what it’s up to",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding…",
-   "published": "2026-12-15T20:43:30+00:00",
-   "topics": [
-    "AI Agents",
-    "AI Safety"
-   ],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Will a cuter robot get physical AI into homes faster?",
-   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-   "published": "2026-12-15T20:28:45+00:00",
-   "topics": [
-    "Robotics"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Muse AI now has a Windows app",
-   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for…",
-   "published": "2026-12-15T20:23:29+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI agents are running into a busywork problem",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-   "published": "2026-12-15T19:48:51+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so…",
-   "published": "2026-12-15T18:17:00+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "source": "Google DeepMind",
-   "category": "Research lab",
-   "summary": "",
-   "published": "2026-12-15T18:01:30+00:00",
-   "topics": [],
-   "cluster": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "lead": true,
    "also": []
   }
