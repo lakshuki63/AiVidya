@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:44+05:30",
+ "updated": "2026-12-25T03:32+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -45,12 +45,12 @@
    "count": 3
   },
   {
-   "topic": "Startups & Funding",
+   "topic": "Education",
    "count": 3
   },
   {
-   "topic": "Education",
-   "count": 3
+   "topic": "Open Source",
+   "count": 2
   },
   {
    "topic": "Image & Video Gen",
@@ -93,6 +93,18 @@
    "also": []
   },
   {
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the…",
+   "published": "2026-12-24T15:58:39+00:00",
+   "topics": [],
+   "cluster": "https://news.ycombinator.com/item?id=51039208",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
    "source": "TechCrunch AI",
@@ -121,7 +133,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 824 points · 488 comments",
+   "summary": "Discussed on Hacker News · 995 points · 613 comments",
    "published": "2026-12-24T11:33:09+00:00",
    "topics": [
     "Chips & Compute"
@@ -531,12 +543,26 @@
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 204 points · 95 comments",
+   "summary": "Discussed on Hacker News · 208 points · 98 comments",
    "published": "2026-12-23T19:56:25+00:00",
    "topics": [
     "AI Agents"
    ],
    "cluster": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 648 points · 260 comments",
+   "published": "2026-12-23T19:17:45+00:00",
+   "topics": [
+    "Open Source"
+   ],
+   "cluster": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "lead": true,
    "also": []
   },
@@ -573,7 +599,7 @@
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 481 points · 229 comments",
+   "summary": "Discussed on Hacker News · 485 points · 238 comments",
    "published": "2026-12-23T17:46:50+00:00",
    "topics": [],
    "cluster": "https://www.adriankrebs.ch/hn-lab-sentiment/",
@@ -680,7 +706,7 @@
    "url": "https://github.com/erfanzar/inferrex",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 328 points · 98 comments",
+   "summary": "Discussed on Hacker News · 330 points · 106 comments",
    "published": "2026-12-23T13:43:24+00:00",
    "topics": [
     "LLMs"
@@ -694,7 +720,7 @@
    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 207 points · 339 comments",
+   "summary": "Discussed on Hacker News · 209 points · 340 comments",
    "published": "2026-12-23T13:24:42+00:00",
    "topics": [],
    "cluster": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
@@ -706,7 +732,7 @@
    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 171 # Comments: 110",
+   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 180 # Comments: 123",
    "published": "2026-12-23T12:35:09+00:00",
    "topics": [
     "Education"
@@ -1135,7 +1161,7 @@
    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 247 points · 165 comments",
+   "summary": "Discussed on Hacker News · 247 points · 166 comments",
    "published": "2026-12-22T21:02:33+00:00",
    "topics": [],
    "cluster": "https://skepticalscience.com/ai-worse-for-climate.html",
@@ -2038,32 +2064,6 @@
    "published": "2026-12-21T00:00:00+00:00",
    "topics": [],
    "cluster": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "published": "2026-12-21T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "The year AI got better, and the backlash got worse",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the…",
-   "published": "2026-12-20T23:34:02+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
    "lead": true,
    "also": []
   }
