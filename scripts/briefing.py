@@ -1,4 +1,4 @@
-"""Write the Daily AI Briefing with a free LLM from GitHub Models.
+"""Write the Daily AI Briefing with an LLM (Google Gemini by default).
 
 Runs at most once a day (the first run after BRIEFING_HOUR_IST). It reads today's
 top stories from data/news.json and asks the model for:
@@ -11,7 +11,11 @@ Output: data/briefings/YYYY-MM-DD.json and data/briefings/index.json.
 If the model can't be reached, it logs a warning and the site keeps showing
 the previous briefing. It never breaks the news update.
 
-Auth: the workflow's built-in GITHUB_TOKEN with `models: read` permission.
+Provider: any OpenAI-compatible chat API. Defaults to Google Gemini's
+OpenAI-compatible endpoint. Configure with:
+  AI_API_KEY  (secret)    API key, e.g. a Gemini key from Google AI Studio
+  AI_BASE_URL (optional)  defaults to Gemini's OpenAI-compatible base URL
+  AI_MODEL    (optional)  if unset, the newest available "flash" model is picked
 """
 from __future__ import annotations
 
@@ -29,9 +33,7 @@ NEWS_FILE = ROOT / "data" / "news.json"
 OUT_DIR = ROOT / "data" / "briefings"
 IST = timezone(timedelta(hours=5, minutes=30))
 BRIEFING_HOUR_IST = 12
-ENDPOINT = "https://models.github.ai/inference/chat/completions"
-# Tried in order; set the AI_MODEL repository variable to use another model.
-MODELS = [m for m in [os.environ.get("AI_MODEL", "").strip(), "openai/gpt-4.1-mini", "openai/gpt-4.1", "openai/gpt-4o-mini"] if m]
+BASE_URL = (os.environ.get("AI_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai").rstrip("/")
 MAX_STORIES = 45
 
 SYSTEM = """You are the editor of AiVidya, a daily AI news site for students and AI enthusiasts.
@@ -85,32 +87,66 @@ def pick_stories(news: dict) -> list[dict]:
     return out
 
 
-def call_model(model: str, token: str, user: str) -> dict:
-    body = json.dumps({
+def _request(path: str, key: str, body: dict | None = None) -> dict:
+    req = urllib.request.Request(f"{BASE_URL}/{path}", method="POST" if body else "GET",
+                                 data=json.dumps(body).encode() if body else None,
+                                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        raw = r.read().decode("utf-8", "replace")
+    try:
+        return json.loads(raw)
+    except ValueError:
+        raise ValueError(f"non-JSON response: {raw[:300]!r}")
+
+
+def pick_models(key: str) -> list[str]:
+    """AI_MODEL if set; otherwise the newest general 'flash' models the key can use."""
+    if os.environ.get("AI_MODEL", "").strip():
+        return [os.environ["AI_MODEL"].strip()]
+    try:
+        ids = [m["id"].split("/")[-1] for m in _request("models", key).get("data", [])]
+    except (urllib.error.URLError, ValueError, KeyError, TimeoutError) as e:
+        print(f"[briefing] couldn't list models ({e}); using defaults", file=sys.stderr)
+        ids = []
+    skip = ("image", "tts", "audio", "live", "embedding", "vision", "exp", "preview", "lite", "thinking")
+    flash = [i for i in ids if "flash" in i and not any(w in i for w in skip)]
+
+    def version(i):
+        nums = re.findall(r"\d+(?:\.\d+)?", i)
+        return float(nums[0]) if nums else 0.0
+    flash.sort(key=version, reverse=True)
+    return (flash[:3] or []) + ["gemini-flash-latest", "gemini-2.5-flash"]
+
+
+def extract_json(text: str) -> dict:
+    text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
+    try:
+        return json.loads(text)
+    except ValueError:
+        m = re.search(r"\{.*\}", text, re.S)
+        if not m:
+            raise
+        return json.loads(m.group(0))
+
+
+def call_model(model: str, key: str, user: str) -> dict:
+    body = {
         "model": model,
         "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
         "temperature": 0.3,
-        "max_tokens": 1800,
+        "max_tokens": 8000,  # thinking models spend part of this on reasoning
         "response_format": {"type": "json_object"},
-    }).encode()
-    req = urllib.request.Request(ENDPOINT, data=body, method="POST", headers={
-        "Authorization": f"Bearer {token}",
-        "Content-Type": "application/json",
-        "Accept": "application/vnd.github+json",
-        "X-GitHub-Api-Version": "2022-11-28",
-    })
-    with urllib.request.urlopen(req, timeout=90) as r:
-        raw = r.read().decode("utf-8", "replace")
-        status, ctype = r.status, r.headers.get("Content-Type", "")
+    }
     try:
-        data = json.loads(raw)
-    except ValueError:
-        raise ValueError(f"non-JSON response (HTTP {status}, {ctype}): {raw[:300]!r}")
+        data = _request("chat/completions", key, body)
+    except urllib.error.HTTPError as e:
+        if e.code != 400:
+            raise
+        body.pop("response_format")  # some providers/models reject it: retry without
+        data = _request("chat/completions", key, body)
     if "choices" not in data:
-        raise ValueError(f"unexpected response (HTTP {status}): {raw[:300]!r}")
-    text = data["choices"][0]["message"].get("content") or ""
-    text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
-    return json.loads(text)
+        raise ValueError(f"unexpected response: {json.dumps(data)[:300]}")
+    return extract_json(data["choices"][0]["message"].get("content") or "")
 
 
 def validate(raw: dict, stories: list[dict]) -> dict:
@@ -144,9 +180,9 @@ def main() -> None:
         return
     if now.hour < BRIEFING_HOUR_IST and not force:
         return
-    token = os.environ.get("GITHUB_TOKEN")
+    token = os.environ.get("AI_API_KEY", "").strip()
     if not token:
-        print("[briefing] no GITHUB_TOKEN, skipping", file=sys.stderr)
+        print("[briefing] no AI_API_KEY secret set, skipping (see README > Configuration)", file=sys.stderr)
         return
 
     news = json.loads(NEWS_FILE.read_text(encoding="utf-8"))
@@ -158,7 +194,11 @@ def main() -> None:
         f"{i}. [{a['source']}{' +' + str(len(a.get('also', []))) + ' more' if a.get('also') else ''}] {a['title']}: {a.get('summary', '')[:220]}"
         for i, a in enumerate(stories, 1))
 
-    for model in MODELS:
+    seen = []
+    for model in pick_models(token):
+        if model in seen:
+            continue
+        seen.append(model)
         try:
             briefing = validate(call_model(model, token, PROMPT.format(stories=listing)), stories)
             break

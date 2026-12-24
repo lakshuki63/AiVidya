@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![GitHub Models](https://img.shields.io/badge/LLM-GitHub%20Models-181717?logo=github)
+![Gemini](https://img.shields.io/badge/LLM-Google%20Gemini-4285F4?logo=googlegemini&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?logo=vercel)
 
 </div>
@@ -46,7 +46,7 @@ The interface supports light and dark themes, works on mobile, and is built with
                 │        │                                     │
                 │  analysis.py     clustering · trend series   │
                 │        │                                     │
-                │  briefing.py ──► GitHub Models (LLM)         │
+                │  briefing.py ──► Gemini API (LLM)            │
                 └────────┬─────────────────────────────────────┘
                          ▼
           data/news.json · data/trends.json · data/briefings/
@@ -60,11 +60,11 @@ The interface supports light and dark themes, works on mobile, and is built with
 - **Ingestion** (`scripts/fetch_news.py`): parses RSS 2.0, RSS 1.0 (RDF) and Atom feeds using only the Python standard library. It normalises dates to UTC, strips feed boilerplate, and tags each story against a set of topic patterns. A failing source is logged and skipped, so it never interrupts a run. A daily archive keeps the full history.
 - **Story clustering** (`scripts/analysis.py`): measures keyword similarity between headlines and summaries using Jaccard overlap, within a 72-hour window. Stories that pass the threshold are grouped under a lead story. Research papers are never merged, and exact re-posts from the same outlet are removed.
 - **Trend analysis** (`scripts/analysis.py`): buckets every archived story by publication date (IST) to build daily counts per topic. Momentum is each topic's *share* of total coverage this week compared with last week, which keeps the measure robust when overall news volume changes. Percentage changes are only shown once there's enough history for them to be meaningful.
-- **LLM briefing** (`scripts/briefing.py`): ranks stories by recency and how many outlets covered them, then prompts a model on GitHub Models for structured JSON output. Several guardrails apply:
+- **LLM briefing** (`scripts/briefing.py`): ranks stories by recency and how many outlets covered them, then prompts an LLM (Google Gemini by default, via its OpenAI-compatible API) for structured JSON output. Several guardrails apply:
   - the model may only use the supplied stories
   - every point must cite valid story references, and uncited points are dropped
   - output fields are length-limited
-  - the script falls back through a list of models
+  - the provider is configurable, and the script picks the newest available model with fallbacks
   - if generation fails, the previous briefing stays live
 
 ### Front end
@@ -106,7 +106,7 @@ python -m http.server 8000      # then open http://localhost:8000
 cd scripts
 python fetch_news.py            # fetch feeds, cluster stories, update trends
 python build_posts.py           # rebuild the post index
-GITHUB_TOKEN=<token> FORCE_BRIEFING=true python briefing.py   # needs a token with models:read
+AI_API_KEY=<gemini-key> FORCE_BRIEFING=true python briefing.py
 ```
 
 ### Configuration
@@ -116,9 +116,16 @@ Repository variables (**Settings → Secrets and variables → Actions → Varia
 | Variable | Purpose |
 |---|---|
 | `GIT_NAME`, `GIT_EMAIL` | Author identity for pipeline updates |
-| `AI_MODEL` *(optional)* | Model ID for the briefing, e.g. `openai/gpt-4.1`. Defaults to `openai/gpt-4.1-mini` with fallbacks |
+| `AI_MODEL` *(optional)* | Model ID for the briefing. Defaults to the newest available Gemini Flash model |
+| `AI_BASE_URL` *(optional)* | Any OpenAI-compatible API base URL. Defaults to Gemini |
 
-The workflow needs **Read and write permissions** (**Settings → Actions → General**). It uses the built-in `GITHUB_TOKEN` with the `models: read` scope, so no external API keys are required.
+Repository secret (**Secrets** tab):
+
+| Secret | Purpose |
+|---|---|
+| `AI_API_KEY` | API key for the briefing model, e.g. a Gemini key from [Google AI Studio](https://aistudio.google.com/apikey) |
+
+The workflow needs **Read and write permissions** (**Settings → Actions → General**).
 
 You can customise sources, topics and the pipeline:
 - **Sources and topics:** `FEEDS` and `TOPICS` in `scripts/fetch_news.py`

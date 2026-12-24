@@ -1,11 +1,13 @@
 name: Update AI news
 
-# Wakes up every hour from 07:53 to 22:53 IST. Each day has its own random plan
-# (scripts/should_run.py) so it commits a random 1-6 times a day at random hours.
-# Times below are UTC (IST = UTC + 5:30). GitHub may start runs a few minutes late.
+# Wakes up hourly (GitHub runs only some of these, often late). Each run decides
+# from today's update history whether to publish (scripts/should_run.py):
+# at least one update a day, up to a random daily target of 1-6.
+# Times below are UTC (IST = UTC + 5:30).
 on:
   schedule:
     - cron: "23 2-17 * * *"
+    - cron: "47 */2 * * *"
   workflow_dispatch:
     inputs:
       force_briefing:
@@ -15,7 +17,6 @@ on:
 
 permissions:
   contents: write
-  models: read      # free AI models (GitHub Models) for the daily briefing
 
 concurrency:
   group: repo-writes
@@ -26,6 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50   # recent history, to count today's updates
 
       - name: Is this one of today's random commit times?
         id: gate
@@ -48,7 +51,8 @@ jobs:
         if: steps.gate.outputs.go == 'yes'
         continue-on-error: true
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
           AI_MODEL: ${{ vars.AI_MODEL }}
           FORCE_BRIEFING: ${{ inputs.force_briefing }}
         run: python scripts/briefing.py
