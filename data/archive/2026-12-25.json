@@ -1387,5 +1387,362 @@
   "cluster": "https://skepticalscience.com/ai-worse-for-climate.html",
   "lead": true,
   "also": []
+ },
+ {
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "published": "2026-12-24T22:32:42+00:00",
+  "topics": [
+   "AI Agents"
+  ],
+  "cluster": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
+  "published": "2026-12-25T13:19:01+00:00",
+  "topics": [
+   "Chips & Compute"
+  ],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+  "url": "https://arxiv.org/abs/2612.39780",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "AI Agents"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39780",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Safe Automated Research",
+  "url": "https://arxiv.org/abs/2612.39815",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "Reasoning",
+   "AI Safety"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39815",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Design and Analysis of Nano Medical Foundation Models",
+  "url": "https://arxiv.org/abs/2612.39824",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "Healthcare AI"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39824",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+  "url": "https://arxiv.org/abs/2612.39826",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39826",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+  "url": "https://arxiv.org/abs/2612.39836",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "Robotics",
+   "Regulation",
+   "Benchmarks"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39836",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+  "url": "https://arxiv.org/abs/2612.39837",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "AI Agents",
+   "RAG & Search"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39837",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+  "url": "https://arxiv.org/abs/2612.39856",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "LLMs"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39856",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+  "url": "https://arxiv.org/abs/2612.39857",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology,…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "Multimodal",
+   "RAG & Search"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39857",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+  "url": "https://arxiv.org/abs/2612.39907",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "AI Agents",
+   "Reasoning"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39907",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+  "url": "https://arxiv.org/abs/2612.39937",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "AI Safety",
+   "Regulation"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39937",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+  "url": "https://arxiv.org/abs/2612.39938",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39938",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Inference-Time Attention Manipulation",
+  "url": "https://arxiv.org/abs/2612.39943",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "Open Source",
+   "AI Safety"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39943",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+  "url": "https://arxiv.org/abs/2612.39772",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39772",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+  "url": "https://arxiv.org/abs/2612.39812",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "Image & Video Gen",
+   "Healthcare AI"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39812",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+  "url": "https://arxiv.org/abs/2612.39832",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39832",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+  "url": "https://arxiv.org/abs/2612.39875",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39875",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Learning with Erasures",
+  "url": "https://arxiv.org/abs/2612.39885",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39885",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+  "url": "https://arxiv.org/abs/2612.39913",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "Image & Video Gen"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39913",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Scaling Laws of Machine Learning Conference Peer Review",
+  "url": "https://arxiv.org/abs/2612.39915",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [
+   "Regulation"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.39915",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+  "url": "https://arxiv.org/abs/2612.39928",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39928",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+  "url": "https://arxiv.org/abs/2612.39951",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39951",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+  "url": "https://arxiv.org/abs/2612.39959",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS).…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39959",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Grid Optimization Foundational Models with Multi-Task Pre-Training",
+  "url": "https://arxiv.org/abs/2612.39979",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Recent research on neural grid optimization has received considerable attention due to the promise of producing solutions of reasonable accuracy at orders-of-magnitude speedup compared to classical methods. The vast majority of…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.39979",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Retain-Forget Limits and Tradeoffs in Machine Unlearning with Partial Information",
+  "url": "https://arxiv.org/abs/2612.40003",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Machine unlearning is commonly framed as an approximation to retraining on the retained data. While prior literature typically characterizes unlearning as a tradeoff between computational efficiency and accuracy, this work…",
+  "published": "2026-12-25T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.40003",
+  "lead": true,
+  "also": []
  }
 ]
