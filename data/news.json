@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:09+05:30",
+ "updated": "2026-12-26T14:18+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -505,7 +505,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1270 points · 748 comments",
+   "summary": "Discussed on Hacker News · 1273 points · 749 comments",
    "published": "2026-12-24T11:33:09+00:00",
    "topics": [
     "Chips & Compute"
@@ -915,7 +915,7 @@
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 217 points · 108 comments",
+   "summary": "Discussed on Hacker News · 218 points · 109 comments",
    "published": "2026-12-23T19:56:25+00:00",
    "topics": [
     "AI Agents"
@@ -929,7 +929,7 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1899 points · 681 comments",
+   "summary": "Discussed on Hacker News · 1926 points · 695 comments",
    "published": "2026-12-23T19:17:45+00:00",
    "topics": [
     "Open Source"
@@ -971,7 +971,7 @@
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 492 points · 244 comments",
+   "summary": "Discussed on Hacker News · 493 points · 245 comments",
    "published": "2026-12-23T17:46:50+00:00",
    "topics": [],
    "cluster": "https://www.adriankrebs.ch/hn-lab-sentiment/",
@@ -1092,7 +1092,7 @@
    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 213 points · 345 comments",
+   "summary": "Discussed on Hacker News · 214 points · 346 comments",
    "published": "2026-12-23T13:24:42+00:00",
    "topics": [],
    "cluster": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
@@ -1104,7 +1104,7 @@
    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 193 # Comments: 139",
+   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 194 # Comments: 143",
    "published": "2026-12-23T12:35:09+00:00",
    "topics": [
     "Education"
