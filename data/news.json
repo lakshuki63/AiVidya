@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:08+05:30",
+ "updated": "2026-12-26T08:09+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -26,14 +26,14 @@
   },
   {
    "topic": "AI Safety",
-   "count": 7
-  },
-  {
-   "topic": "Reasoning",
-   "count": 5
+   "count": 8
   },
   {
    "topic": "Regulation",
+   "count": 6
+  },
+  {
+   "topic": "Reasoning",
    "count": 5
   },
   {
@@ -72,11 +72,26 @@
    "source": "The Verge AI",
    "category": "News",
    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
-   "published": "2026-12-25T13:19:01+00:00",
+   "published": "2026-12-26T02:00:37+00:00",
    "topics": [
     "Chips & Compute"
    ],
    "cluster": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "published": "2026-12-25T23:25:29+00:00",
+   "topics": [
+    "AI Safety",
+    "Regulation"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
    "lead": true,
    "also": []
   },
@@ -490,7 +505,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1266 points · 748 comments",
+   "summary": "Discussed on Hacker News · 1270 points · 748 comments",
    "published": "2026-12-24T11:33:09+00:00",
    "topics": [
     "Chips & Compute"
@@ -914,7 +929,7 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1885 points · 670 comments",
+   "summary": "Discussed on Hacker News · 1899 points · 681 comments",
    "published": "2026-12-23T19:17:45+00:00",
    "topics": [
     "Open Source"
@@ -956,7 +971,7 @@
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 491 points · 243 comments",
+   "summary": "Discussed on Hacker News · 492 points · 244 comments",
    "published": "2026-12-23T17:46:50+00:00",
    "topics": [],
    "cluster": "https://www.adriankrebs.ch/hn-lab-sentiment/",
@@ -1077,7 +1092,7 @@
    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 212 points · 345 comments",
+   "summary": "Discussed on Hacker News · 213 points · 345 comments",
    "published": "2026-12-23T13:24:42+00:00",
    "topics": [],
    "cluster": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
@@ -1089,7 +1104,7 @@
    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 191 # Comments: 138",
+   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 193 # Comments: 139",
    "published": "2026-12-23T12:35:09+00:00",
    "topics": [
     "Education"
@@ -2057,20 +2072,6 @@
    "published": "2026-12-21T05:00:00+00:00",
    "topics": [],
    "cluster": "https://arxiv.org/abs/2612.29654",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-   "url": "https://arxiv.org/abs/2612.29685",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified…",
-   "published": "2026-12-21T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.29685",
    "lead": true,
    "also": []
   }
