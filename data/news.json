@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:16+05:30",
+ "updated": "2026-12-27T01:42+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -18,11 +18,11 @@
  "trending": [
   {
    "topic": "AI Agents",
-   "count": 16
+   "count": 15
   },
   {
    "topic": "LLMs",
-   "count": 15
+   "count": 14
   },
   {
    "topic": "AI Safety",
@@ -37,6 +37,10 @@
    "count": 5
   },
   {
+   "topic": "Healthcare AI",
+   "count": 5
+  },
+  {
    "topic": "Image & Video Gen",
    "count": 4
   },
@@ -45,27 +49,49 @@
    "count": 4
   },
   {
-   "topic": "Healthcare AI",
-   "count": 4
-  },
-  {
-   "topic": "Open Source",
-   "count": 3
-  },
-  {
    "topic": "Chips & Compute",
    "count": 3
   },
   {
-   "topic": "Education",
-   "count": 3
+   "topic": "Open Source",
+   "count": 2
   },
   {
    "topic": "RAG & Search",
    "count": 2
+  },
+  {
+   "topic": "Startups & Funding",
+   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "published": "2026-12-26T18:25:12+00:00",
+   "topics": [
+    "Healthcare AI"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 457 points · 177 comments",
+   "published": "2026-12-26T16:19:19+00:00",
+   "topics": [],
+   "cluster": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "Jensen Huang and the dark side of the founder myth",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -505,7 +531,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1277 points · 750 comments",
+   "summary": "Discussed on Hacker News · 1281 points · 755 comments",
    "published": "2026-12-24T11:33:09+00:00",
    "topics": [
     "Chips & Compute"
@@ -915,7 +941,7 @@
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 218 points · 109 comments",
+   "summary": "Discussed on Hacker News · 219 points · 109 comments",
    "published": "2026-12-23T19:56:25+00:00",
    "topics": [
     "AI Agents"
@@ -929,7 +955,7 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1983 points · 707 comments",
+   "summary": "Discussed on Hacker News · 1994 points · 720 comments",
    "published": "2026-12-23T19:17:45+00:00",
    "topics": [
     "Open Source"
@@ -971,7 +997,7 @@
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 493 points · 247 comments",
+   "summary": "Discussed on Hacker News · 494 points · 247 comments",
    "published": "2026-12-23T17:46:50+00:00",
    "topics": [],
    "cluster": "https://www.adriankrebs.ch/hn-lab-sentiment/",
@@ -1078,7 +1104,7 @@
    "url": "https://github.com/erfanzar/inferrex",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 336 points · 109 comments",
+   "summary": "Discussed on Hacker News · 337 points · 109 comments",
    "published": "2026-12-23T13:43:24+00:00",
    "topics": [
     "LLMs"
@@ -1092,7 +1118,7 @@
    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 214 points · 347 comments",
+   "summary": "Discussed on Hacker News · 215 points · 347 comments",
    "published": "2026-12-23T13:24:42+00:00",
    "topics": [],
    "cluster": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
@@ -2045,33 +2071,6 @@
     "LLMs"
    ],
    "cluster": "https://arxiv.org/abs/2612.29581",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-   "url": "https://arxiv.org/abs/2612.29645",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that…",
-   "published": "2026-12-21T05:00:00+00:00",
-   "topics": [
-    "AI Agents",
-    "Chips & Compute"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.29645",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-   "url": "https://arxiv.org/abs/2612.29654",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum…",
-   "published": "2026-12-21T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.29654",
    "lead": true,
    "also": []
   }
