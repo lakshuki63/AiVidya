@@ -1061,5 +1061,41 @@
   "cluster": "https://news.ycombinator.com/item?id=51016411",
   "lead": true,
   "also": []
+ },
+ {
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "published": "2026-12-26T21:30:32+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "US bill would require identity checks to download certain AI models",
+  "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 118 points · 60 comments",
+  "published": "2026-12-26T23:38:35+00:00",
+  "topics": [],
+  "cluster": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Ask HN: How are you hoping to build a business in the AI era?",
+  "url": "https://news.ycombinator.com/item?id=51063812",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 171 #…",
+  "published": "2026-12-26T17:23:59+00:00",
+  "topics": [],
+  "cluster": "https://news.ycombinator.com/item?id=51063812",
+  "lead": true,
+  "also": []
  }
 ]

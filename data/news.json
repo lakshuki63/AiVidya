@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-27T01:42+05:30",
+ "updated": "2026-12-27T12:07+05:30",
  "sources_ok": [
   "Hugging Face",
-  "Google DeepMind",
   "OpenAI",
   "Google AI",
   "MIT Tech Review",
@@ -13,6 +12,7 @@
   "Hacker News"
  ],
  "sources_failed": [
+  "Google DeepMind",
   "VentureBeat AI"
  ],
  "trending": [
@@ -26,7 +26,7 @@
   },
   {
    "topic": "AI Safety",
-   "count": 8
+   "count": 7
   },
   {
    "topic": "Regulation",
@@ -67,6 +67,30 @@
  ],
  "articles": [
   {
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 118 points · 60 comments",
+   "published": "2026-12-26T23:38:35+00:00",
+   "topics": [],
+   "cluster": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "published": "2026-12-26T21:30:32+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "source": "TechCrunch AI",
@@ -81,11 +105,23 @@
    "also": []
   },
   {
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 171 #…",
+   "published": "2026-12-26T17:23:59+00:00",
+   "topics": [],
+   "cluster": "https://news.ycombinator.com/item?id=51063812",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 457 points · 177 comments",
+   "summary": "Discussed on Hacker News · 937 points · 382 comments",
    "published": "2026-12-26T16:19:19+00:00",
    "topics": [],
    "cluster": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -531,7 +567,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1281 points · 755 comments",
+   "summary": "Discussed on Hacker News · 1281 points · 756 comments",
    "published": "2026-12-24T11:33:09+00:00",
    "topics": [
     "Chips & Compute"
@@ -941,7 +977,7 @@
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 219 points · 109 comments",
+   "summary": "Discussed on Hacker News · 220 points · 109 comments",
    "published": "2026-12-23T19:56:25+00:00",
    "topics": [
     "AI Agents"
@@ -955,7 +991,7 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1994 points · 720 comments",
+   "summary": "Discussed on Hacker News · 2000 points · 733 comments",
    "published": "2026-12-23T19:17:45+00:00",
    "topics": [
     "Open Source"
@@ -1104,7 +1140,7 @@
    "url": "https://github.com/erfanzar/inferrex",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 337 points · 109 comments",
+   "summary": "Discussed on Hacker News · 338 points · 109 comments",
    "published": "2026-12-23T13:43:24+00:00",
    "topics": [
     "LLMs"
@@ -1118,7 +1154,7 @@
    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 215 points · 347 comments",
+   "summary": "Discussed on Hacker News · 216 points · 347 comments",
    "published": "2026-12-23T13:24:42+00:00",
    "topics": [],
    "cluster": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
@@ -2033,44 +2069,6 @@
     "AI Agents"
    ],
    "cluster": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "published": "2026-12-21T06:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/gpt-ada-physics",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "published": "2026-12-21T05:44:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/next-generation-game-development",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-   "url": "https://arxiv.org/abs/2612.29581",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the…",
-   "published": "2026-12-21T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.29581",
    "lead": true,
    "also": []
   }
