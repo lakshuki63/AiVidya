@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:51+05:30",
+ "updated": "2026-12-28T00:41+05:30",
  "sources_ok": [
   "Hugging Face",
   "OpenAI",
@@ -26,7 +26,7 @@
   },
   {
    "topic": "AI Safety",
-   "count": 7
+   "count": 6
   },
   {
    "topic": "Regulation",
@@ -34,6 +34,10 @@
   },
   {
    "topic": "Reasoning",
+   "count": 5
+  },
+  {
+   "topic": "Chips & Compute",
    "count": 5
   },
   {
@@ -49,10 +53,6 @@
    "count": 4
   },
   {
-   "topic": "Chips & Compute",
-   "count": 3
-  },
-  {
    "topic": "Open Source",
    "count": 2
   },
@@ -61,20 +61,60 @@
    "count": 2
   },
   {
-   "topic": "Startups & Funding",
-   "count": 2
+   "topic": "Robotics",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "published": "2026-12-27T17:00:00+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 228 points · 155 comments",
+   "published": "2026-12-27T13:29:24+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "url": "https://www.nippon.com/en/articles/-/58275",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 309 points · 192 comments",
+   "summary": "Discussed on Hacker News · 408 points · 221 comments",
    "published": "2026-12-27T09:16:39+00:00",
    "topics": [],
    "cluster": "https://www.nippon.com/en/articles/-/58275",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 122 points · 62 comments",
+   "published": "2026-12-27T04:46:00+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
    "lead": true,
    "also": []
   },
@@ -83,7 +123,7 @@
    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 132 points · 71 comments",
+   "summary": "Discussed on Hacker News · 134 points · 73 comments",
    "published": "2026-12-26T23:38:35+00:00",
    "topics": [],
    "cluster": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
@@ -121,7 +161,7 @@
    "url": "https://news.ycombinator.com/item?id=51063812",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 201 #…",
+   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 210 #…",
    "published": "2026-12-26T17:23:59+00:00",
    "topics": [],
    "cluster": "https://news.ycombinator.com/item?id=51063812",
@@ -133,7 +173,7 @@
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1123 points · 440 comments",
+   "summary": "Discussed on Hacker News · 1145 points · 448 comments",
    "published": "2026-12-26T16:19:19+00:00",
    "topics": [],
    "cluster": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -579,7 +619,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1282 points · 757 comments",
+   "summary": "Discussed on Hacker News · 1284 points · 757 comments",
    "published": "2026-12-24T11:33:09+00:00",
    "topics": [
     "Chips & Compute"
@@ -989,7 +1029,7 @@
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 220 points · 109 comments",
+   "summary": "Discussed on Hacker News · 220 points · 110 comments",
    "published": "2026-12-23T19:56:25+00:00",
    "topics": [
     "AI Agents"
@@ -1045,7 +1085,7 @@
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 494 points · 246 comments",
+   "summary": "Discussed on Hacker News · 495 points · 246 comments",
    "published": "2026-12-23T17:46:50+00:00",
    "topics": [],
    "cluster": "https://www.adriankrebs.ch/hn-lab-sentiment/",
@@ -2031,42 +2071,6 @@
     "Education"
    ],
    "cluster": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "published": "2026-12-21T14:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/voyager",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\"…",
-   "published": "2026-12-21T13:39:36+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "When we look at AI all we see is ourselves",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on…",
-   "published": "2026-12-21T13:39:12+00:00",
-   "topics": [],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
    "lead": true,
    "also": []
   }
