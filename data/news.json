@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:07+05:30",
+ "updated": "2026-12-27T21:51+05:30",
  "sources_ok": [
   "Hugging Face",
   "OpenAI",
@@ -22,7 +22,7 @@
   },
   {
    "topic": "LLMs",
-   "count": 14
+   "count": 13
   },
   {
    "topic": "AI Safety",
@@ -67,11 +67,23 @@
  ],
  "articles": [
   {
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 309 points · 192 comments",
+   "published": "2026-12-27T09:16:39+00:00",
+   "topics": [],
+   "cluster": "https://www.nippon.com/en/articles/-/58275",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "US bill would require identity checks to download certain AI models",
    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 118 points · 60 comments",
+   "summary": "Discussed on Hacker News · 132 points · 71 comments",
    "published": "2026-12-26T23:38:35+00:00",
    "topics": [],
    "cluster": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
@@ -109,7 +121,7 @@
    "url": "https://news.ycombinator.com/item?id=51063812",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 171 #…",
+   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 201 #…",
    "published": "2026-12-26T17:23:59+00:00",
    "topics": [],
    "cluster": "https://news.ycombinator.com/item?id=51063812",
@@ -121,7 +133,7 @@
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 937 points · 382 comments",
+   "summary": "Discussed on Hacker News · 1123 points · 440 comments",
    "published": "2026-12-26T16:19:19+00:00",
    "topics": [],
    "cluster": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -567,7 +579,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1281 points · 756 comments",
+   "summary": "Discussed on Hacker News · 1282 points · 757 comments",
    "published": "2026-12-24T11:33:09+00:00",
    "topics": [
     "Chips & Compute"
@@ -991,7 +1003,7 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 2000 points · 733 comments",
+   "summary": "Discussed on Hacker News · 2003 points · 736 comments",
    "published": "2026-12-23T19:17:45+00:00",
    "topics": [
     "Open Source"
@@ -1033,7 +1045,7 @@
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 494 points · 247 comments",
+   "summary": "Discussed on Hacker News · 494 points · 246 comments",
    "published": "2026-12-23T17:46:50+00:00",
    "topics": [],
    "cluster": "https://www.adriankrebs.ch/hn-lab-sentiment/",
@@ -1154,7 +1166,7 @@
    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 216 points · 347 comments",
+   "summary": "Discussed on Hacker News · 217 points · 347 comments",
    "published": "2026-12-23T13:24:42+00:00",
    "topics": [],
    "cluster": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
@@ -2055,20 +2067,6 @@
    "published": "2026-12-21T13:39:12+00:00",
    "topics": [],
    "cluster": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Instinct is the first AI agent given access to Amazon listings",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from…",
-   "published": "2026-12-21T13:30:22+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
    "lead": true,
    "also": []
   }

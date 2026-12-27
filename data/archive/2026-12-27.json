@@ -1097,5 +1097,17 @@
   "cluster": "https://news.ycombinator.com/item?id=51063812",
   "lead": true,
   "also": []
+ },
+ {
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "url": "https://www.nippon.com/en/articles/-/58275",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 309 points · 192 comments",
+  "published": "2026-12-27T09:16:39+00:00",
+  "topics": [],
+  "cluster": "https://www.nippon.com/en/articles/-/58275",
+  "lead": true,
+  "also": []
  }
 ]
