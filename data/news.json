@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-28T00:41+05:30",
+ "updated": "2026-12-29T00:57+05:30",
  "sources_ok": [
   "Hugging Face",
+  "Google DeepMind",
   "OpenAI",
   "Google AI",
   "MIT Tech Review",
@@ -12,36 +13,31 @@
   "Hacker News"
  ],
  "sources_failed": [
-  "Google DeepMind",
   "VentureBeat AI"
  ],
  "trending": [
-  {
-   "topic": "AI Agents",
-   "count": 15
-  },
   {
    "topic": "LLMs",
    "count": 13
   },
   {
+   "topic": "AI Agents",
+   "count": 12
+  },
+  {
    "topic": "AI Safety",
-   "count": 6
+   "count": 7
   },
   {
    "topic": "Regulation",
-   "count": 6
-  },
-  {
-   "topic": "Reasoning",
-   "count": 5
+   "count": 7
   },
   {
    "topic": "Chips & Compute",
-   "count": 5
+   "count": 7
   },
   {
-   "topic": "Healthcare AI",
+   "topic": "Reasoning",
    "count": 5
   },
   {
@@ -53,12 +49,16 @@
    "count": 4
   },
   {
-   "topic": "Open Source",
-   "count": 2
+   "topic": "Healthcare AI",
+   "count": 4
   },
   {
    "topic": "RAG & Search",
    "count": 2
+  },
+  {
+   "topic": "Open Source",
+   "count": 1
   },
   {
    "topic": "Robotics",
@@ -66,6 +66,121 @@
   }
  ],
  "articles": [
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is…",
+   "published": "2026-12-28T16:33:04+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-28T16:00:00+00:00",
+   "topics": [],
+   "cluster": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do…",
+   "published": "2026-12-28T15:13:10+00:00",
+   "topics": [
+    "Regulation",
+    "Chips & Compute"
+   ],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 349 points · 160 comments",
+   "published": "2026-12-28T12:39:41+00:00",
+   "topics": [],
+   "cluster": "https://somebodygpt.com/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 176 points · 137 comments",
+   "published": "2026-12-28T00:19:36+00:00",
+   "topics": [],
+   "cluster": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "published": "2026-12-27T22:15:00+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "published": "2026-12-27T19:32:22+00:00",
+   "topics": [
+    "AI Safety"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 235 points · 161 comments",
+   "published": "2026-12-27T19:28:49+00:00",
+   "topics": [],
+   "cluster": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 115 points · 100 comments",
+   "published": "2026-12-27T19:18:59+00:00",
+   "topics": [],
+   "cluster": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "Asia-Pacific ends 2026 on high cyber alert",
    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -79,11 +194,23 @@
    "also": []
   },
   {
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-27T14:50:31+00:00",
+   "topics": [],
+   "cluster": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 228 points · 155 comments",
+   "summary": "Discussed on Hacker News · 431 points · 337 comments",
    "published": "2026-12-27T13:29:24+00:00",
    "topics": [
     "Chips & Compute"
@@ -97,7 +224,7 @@
    "url": "https://www.nippon.com/en/articles/-/58275",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 408 points · 221 comments",
+   "summary": "Discussed on Hacker News · 564 points · 276 comments",
    "published": "2026-12-27T09:16:39+00:00",
    "topics": [],
    "cluster": "https://www.nippon.com/en/articles/-/58275",
@@ -109,7 +236,7 @@
    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 122 points · 62 comments",
+   "summary": "Discussed on Hacker News · 147 points · 80 comments",
    "published": "2026-12-27T04:46:00+00:00",
    "topics": [
     "Chips & Compute"
@@ -123,7 +250,7 @@
    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 134 points · 73 comments",
+   "summary": "Discussed on Hacker News · 136 points · 76 comments",
    "published": "2026-12-26T23:38:35+00:00",
    "topics": [],
    "cluster": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
@@ -161,7 +288,7 @@
    "url": "https://news.ycombinator.com/item?id=51063812",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 210 #…",
+   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 230 #…",
    "published": "2026-12-26T17:23:59+00:00",
    "topics": [],
    "cluster": "https://news.ycombinator.com/item?id=51063812",
@@ -173,7 +300,7 @@
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1145 points · 448 comments",
+   "summary": "Discussed on Hacker News · 1195 points · 474 comments",
    "published": "2026-12-26T16:19:19+00:00",
    "topics": [],
    "cluster": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -619,7 +746,7 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 1284 points · 757 comments",
+   "summary": "Discussed on Hacker News · 1286 points · 758 comments",
    "published": "2026-12-24T11:33:09+00:00",
    "topics": [
     "Chips & Compute"
@@ -1077,6 +1204,18 @@
     "Startups & Funding"
    ],
    "cluster": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being…",
+   "published": "2026-12-23T18:06:53+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
    "lead": true,
    "also": []
   },
@@ -1708,6 +1847,20 @@
    "also": []
   },
   {
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to…",
+   "published": "2026-12-22T19:04:50+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "source": "OpenAI",
@@ -1915,162 +2068,6 @@
    "published": "2026-12-21T21:55:48+00:00",
    "topics": [],
    "cluster": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "published": "2026-12-21T21:35:40+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its…",
-   "published": "2026-12-21T20:35:21+00:00",
-   "topics": [
-    "Coding AI"
-   ],
-   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "published": "2026-12-21T20:14:47+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "url": "https://commontraces.org/",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 935 # Comments: 267",
-   "published": "2026-12-21T19:52:37+00:00",
-   "topics": [
-    "LLMs",
-    "AI Agents",
-    "Open Source"
-   ],
-   "cluster": "https://commontraces.org/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Pricing will remain the same for both models.",
-   "published": "2026-12-21T19:30:00+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Why biologists sense an AI reckoning ahead",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "source": "MIT Tech Review",
-   "category": "News",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune…",
-   "published": "2026-12-21T19:26:41+00:00",
-   "topics": [],
-   "cluster": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-   "published": "2026-12-21T18:13:37+00:00",
-   "topics": [
-    "AI Safety"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "source": "Hugging Face",
-   "category": "Open source",
-   "summary": "",
-   "published": "2026-12-21T18:12:39+00:00",
-   "topics": [],
-   "cluster": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "published": "2026-12-21T18:05:35+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "source": "Hugging Face",
-   "category": "Open source",
-   "summary": "",
-   "published": "2026-12-21T17:08:49+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "70 of our most helpful tips and prompts of 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-   "source": "Google AI",
-   "category": "Research lab",
-   "summary": "",
-   "published": "2026-12-21T16:00:00+00:00",
-   "topics": [],
-   "cluster": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on…",
-   "published": "2026-12-21T15:19:38+00:00",
-   "topics": [
-    "Education"
-   ],
-   "cluster": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
    "lead": true,
    "also": []
   }
