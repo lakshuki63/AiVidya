@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:45+05:30",
+ "updated": "2026-12-29T15:14+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -9,11 +9,11 @@
   "TechCrunch AI",
   "The Verge AI",
   "arXiv cs.AI",
-  "arXiv cs.LG"
+  "arXiv cs.LG",
+  "Hacker News"
  ],
  "sources_failed": [
-  "VentureBeat AI",
-  "Hacker News"
+  "VentureBeat AI"
  ],
  "trending": [
   {
@@ -41,16 +41,16 @@
    "count": 5
   },
   {
-   "topic": "Image & Video Gen",
-   "count": 4
-  },
-  {
    "topic": "Benchmarks",
    "count": 4
   },
   {
    "topic": "Healthcare AI",
    "count": 4
+  },
+  {
+   "topic": "Image & Video Gen",
+   "count": 3
   },
   {
    "topic": "RAG & Search",
@@ -66,6 +66,30 @@
   }
  ],
  "articles": [
+  {
+   "title": "AI is making everything sound the same",
+   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 122 points · 71 comments",
+   "published": "2026-12-29T05:47:47+00:00",
+   "topics": [],
+   "cluster": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 340 points · 166 comments",
+   "published": "2026-12-29T04:13:21+00:00",
+   "topics": [],
+   "cluster": "https://emeraldbook.org/news/dec-2526-2/",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -101,6 +125,18 @@
     "Startups & Funding"
    ],
    "cluster": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 164 points · 26 comments",
+   "published": "2026-12-28T18:06:20+00:00",
+   "topics": [],
+   "cluster": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
    "lead": true,
    "also": []
   },
@@ -148,7 +184,7 @@
    "url": "https://somebodygpt.com/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 349 points · 160 comments",
+   "summary": "Discussed on Hacker News · 389 points · 177 comments",
    "published": "2026-12-28T12:39:41+00:00",
    "topics": [],
    "cluster": "https://somebodygpt.com/",
@@ -160,7 +196,7 @@
    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 176 points · 137 comments",
+   "summary": "Discussed on Hacker News · 182 points · 154 comments",
    "published": "2026-12-28T00:19:36+00:00",
    "topics": [],
    "cluster": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
@@ -200,7 +236,7 @@
    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 235 points · 161 comments",
+   "summary": "Discussed on Hacker News · 237 points · 166 comments",
    "published": "2026-12-27T19:28:49+00:00",
    "topics": [],
    "cluster": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
@@ -212,7 +248,7 @@
    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 115 points · 100 comments",
+   "summary": "Discussed on Hacker News · 115 points · 101 comments",
    "published": "2026-12-27T19:18:59+00:00",
    "topics": [],
    "cluster": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
@@ -248,7 +284,7 @@
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 431 points · 337 comments",
+   "summary": "Discussed on Hacker News · 434 points · 341 comments",
    "published": "2026-12-27T13:29:24+00:00",
    "topics": [
     "Chips & Compute"
@@ -262,7 +298,7 @@
    "url": "https://www.nippon.com/en/articles/-/58275",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 564 points · 276 comments",
+   "summary": "Discussed on Hacker News · 569 points · 278 comments",
    "published": "2026-12-27T09:16:39+00:00",
    "topics": [],
    "cluster": "https://www.nippon.com/en/articles/-/58275",
@@ -274,7 +310,7 @@
    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 147 points · 80 comments",
+   "summary": "Discussed on Hacker News · 149 points · 81 comments",
    "published": "2026-12-27T04:46:00+00:00",
    "topics": [
     "Chips & Compute"
@@ -288,7 +324,7 @@
    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 136 points · 76 comments",
+   "summary": "Discussed on Hacker News · 137 points · 76 comments",
    "published": "2026-12-26T23:38:35+00:00",
    "topics": [],
    "cluster": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
@@ -304,6 +340,18 @@
    "published": "2026-12-26T21:30:32+00:00",
    "topics": [],
    "cluster": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Biology won't fall to AI the way math did",
+   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 141 points · 232 comments",
+   "published": "2026-12-26T19:49:28+00:00",
+   "topics": [],
+   "cluster": "https://bartkolendowski.com/writing/biology-is-not-math.html",
    "lead": true,
    "also": []
   },
@@ -2016,58 +2064,6 @@
     "AI Safety"
    ],
    "cluster": "https://openai.com/index/openai-safety-cases-update",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Meta Muses can now talk to each other",
-   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background…",
-   "published": "2026-12-22T10:41:22+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI in science: 5 existential questions, answered",
-   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "source": "MIT Tech Review",
-   "category": "News",
-   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of…",
-   "published": "2026-12-22T10:00:00+00:00",
-   "topics": [
-    "Robotics"
-   ],
-   "cluster": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "url": "https://news.ycombinator.com/item?id=51004044",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1275 # Comments: 568",
-   "published": "2026-12-22T09:36:14+00:00",
-   "topics": [],
-   "cluster": "https://news.ycombinator.com/item?id=51004044",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "source": "OpenAI",
-   "category": "Research lab",
-   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-   "published": "2026-12-22T00:00:00+00:00",
-   "topics": [],
-   "cluster": "https://openai.com/index/opening-an-openai-office-in-canada",
    "lead": true,
    "also": []
   }

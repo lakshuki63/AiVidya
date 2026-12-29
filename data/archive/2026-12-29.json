@@ -1068,5 +1068,53 @@
   "cluster": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
   "lead": true,
   "also": []
+ },
+ {
+  "title": "AI is making everything sound the same",
+  "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 122 points · 71 comments",
+  "published": "2026-12-29T05:47:47+00:00",
+  "topics": [],
+  "cluster": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "url": "https://emeraldbook.org/news/dec-2526-2/",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 340 points · 166 comments",
+  "published": "2026-12-29T04:13:21+00:00",
+  "topics": [],
+  "cluster": "https://emeraldbook.org/news/dec-2526-2/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 164 points · 26 comments",
+  "published": "2026-12-28T18:06:20+00:00",
+  "topics": [],
+  "cluster": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Biology won't fall to AI the way math did",
+  "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 141 points · 232 comments",
+  "published": "2026-12-26T19:49:28+00:00",
+  "topics": [],
+  "cluster": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+  "lead": true,
+  "also": []
  }
 ]
