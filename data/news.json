@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:37+05:30",
+ "updated": "2026-12-29T23:39+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -22,23 +22,31 @@
   },
   {
    "topic": "Regulation",
-   "count": 8
-  },
-  {
-   "topic": "AI Agents",
-   "count": 7
+   "count": 9
   },
   {
    "topic": "Chips & Compute",
-   "count": 7
+   "count": 8
   },
   {
    "topic": "AI Safety",
    "count": 6
   },
   {
+   "topic": "AI Agents",
+   "count": 5
+  },
+  {
    "topic": "Healthcare AI",
    "count": 4
+  },
+  {
+   "topic": "Startups & Funding",
+   "count": 3
+  },
+  {
+   "topic": "Robotics",
+   "count": 2
   },
   {
    "topic": "Image & Video Gen",
@@ -55,23 +63,93 @@
   {
    "topic": "Benchmarks",
    "count": 2
-  },
-  {
-   "topic": "Startups & Funding",
-   "count": 2
-  },
-  {
-   "topic": "Open Source",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "published": "2026-12-29T16:05:00+00:00",
+   "topics": [
+    "Robotics",
+    "Chips & Compute",
+    "Startups & Funding"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "published": "2026-12-29T15:45:00+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-29T15:00:00+00:00",
+   "topics": [],
+   "cluster": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI",
+   "category": "Research lab",
+   "summary": "",
+   "published": "2026-12-29T15:00:00+00:00",
+   "topics": [],
+   "cluster": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to…",
+   "published": "2026-12-29T14:17:59+00:00",
+   "topics": [
+    "Regulation"
+   ],
+   "cluster": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom…",
+   "published": "2026-12-29T14:14:03+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 150 points · 80 comments",
+   "summary": "Discussed on Hacker News · 530 points · 293 comments",
    "published": "2026-12-29T11:37:46+00:00",
    "topics": [
     "Regulation"
@@ -97,7 +175,7 @@
    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 139 points · 73 comments",
+   "summary": "Discussed on Hacker News · 151 points · 79 comments",
    "published": "2026-12-29T05:47:47+00:00",
    "topics": [],
    "cluster": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
@@ -426,7 +504,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 381 points · 192 comments",
+   "summary": "Discussed on Hacker News · 431 points · 212 comments",
    "published": "2026-12-29T04:13:21+00:00",
    "topics": [],
    "cluster": "https://emeraldbook.org/news/dec-2526-2/",
@@ -476,7 +554,7 @@
    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 165 points · 26 comments",
+   "summary": "Discussed on Hacker News · 168 points · 27 comments",
    "published": "2026-12-28T18:06:20+00:00",
    "topics": [],
    "cluster": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
@@ -527,7 +605,7 @@
    "url": "https://somebodygpt.com/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 392 points · 177 comments",
+   "summary": "Discussed on Hacker News · 394 points · 181 comments",
    "published": "2026-12-28T12:39:41+00:00",
    "topics": [],
    "cluster": "https://somebodygpt.com/",
@@ -539,7 +617,7 @@
    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 186 points · 155 comments",
+   "summary": "Discussed on Hacker News · 186 points · 156 comments",
    "published": "2026-12-28T00:19:36+00:00",
    "topics": [],
    "cluster": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
@@ -627,7 +705,7 @@
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 435 points · 341 comments",
+   "summary": "Discussed on Hacker News · 435 points · 344 comments",
    "published": "2026-12-27T13:29:24+00:00",
    "topics": [
     "Chips & Compute"
@@ -641,7 +719,7 @@
    "url": "https://www.nippon.com/en/articles/-/58275",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 569 points · 278 comments",
+   "summary": "Discussed on Hacker News · 571 points · 279 comments",
    "published": "2026-12-27T09:16:39+00:00",
    "topics": [],
    "cluster": "https://www.nippon.com/en/articles/-/58275",
@@ -653,7 +731,7 @@
    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 149 points · 81 comments",
+   "summary": "Discussed on Hacker News · 150 points · 82 comments",
    "published": "2026-12-27T04:46:00+00:00",
    "topics": [
     "Chips & Compute"
@@ -1581,20 +1659,6 @@
    "also": []
   },
   {
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to…",
-   "published": "2026-12-23T20:16:31+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "cluster": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "lead": true,
-   "also": []
-  },
-  {
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "source": "Hacker News",
@@ -1998,74 +2062,6 @@
     "LLMs"
    ],
    "cluster": "https://arxiv.org/abs/2612.35823",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction",
-   "url": "https://arxiv.org/abs/2612.35532",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Representation learning can compress complex clinical records into a single patient embedding for downstream tasks such as mortality prediction. The problem is that the learned features have no obvious clinical meaning, making it…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [
-    "Healthcare AI"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.35532",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Rethinking World Models: Turning Intermediate Results into Premises",
-   "url": "https://arxiv.org/abs/2612.35533",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "We ask how a neural network should organize its computation, and use this question to examine the design of world models. We propose an ideal state machine that can discover and evaluate intermediate propositions or…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.35533",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
-   "url": "https://arxiv.org/abs/2612.35534",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against whether the concept is true. A strongly solved game supplies that ground truth:…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.35534",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
-   "url": "https://arxiv.org/abs/2612.35575",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "LLM-based agents are increasingly being developed for end-to-end computer science research (CSR), with further progress depending on reliable environments that can be constructed at scale to support their evaluation and…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "AI Agents"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.35575",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data",
-   "url": "https://arxiv.org/abs/2612.35577",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Coherent X-ray diffraction imaging techniques map strain inside crystals with nanometer spatial resolution, but analyses rely on expert-guided non-convex phase retrieval procedures, where each dataset requires careful tuning of…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [
-    "AI Agents",
-    "RAG & Search"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.35577",
    "lead": true,
    "also": []
   }
