@@ -1116,5 +1116,374 @@
   "cluster": "https://bartkolendowski.com/writing/biology-is-not-math.html",
   "lead": true,
   "also": []
+ },
+ {
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's…",
+  "published": "2026-12-23T17:28:42+00:00",
+  "topics": [],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "A guide to Congress’ big plans for Big Tech",
+  "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to…",
+  "published": "2026-12-23T20:16:31+00:00",
+  "topics": [
+   "Regulation"
+  ],
+  "cluster": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese…",
+  "published": "2026-12-29T11:11:29+00:00",
+  "topics": [],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+  "url": "https://arxiv.org/abs/2612.41482",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "Coding AI"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41482",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Penelope Chess: Two Paths to Victory",
+  "url": "https://arxiv.org/abs/2612.41516",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41516",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+  "url": "https://arxiv.org/abs/2612.41536",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41536",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+  "url": "https://arxiv.org/abs/2612.41541",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "Healthcare AI"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41541",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+  "url": "https://arxiv.org/abs/2612.41563",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective:…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "LLMs"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41563",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "A Tractable Circuit Zoo",
+  "url": "https://arxiv.org/abs/2612.41599",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41599",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+  "url": "https://arxiv.org/abs/2612.41603",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "Chips & Compute",
+   "Speech & Audio"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41603",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+  "url": "https://arxiv.org/abs/2612.41617",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41617",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+  "url": "https://arxiv.org/abs/2612.41627",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "Startups & Funding"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41627",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+  "url": "https://arxiv.org/abs/2612.41642",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "Chips & Compute",
+   "Benchmarks"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41642",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+  "url": "https://arxiv.org/abs/2612.41656",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities,…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41656",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+  "url": "https://arxiv.org/abs/2612.41673",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41673",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+  "url": "https://arxiv.org/abs/2612.41475",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "AI Agents"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41475",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
+  "url": "https://arxiv.org/abs/2612.41513",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Heterogeneous treatment effect estimation seeks to characterize how the effect of a treatment varies across individuals with different covariates, despite only one potential outcome being observed for each unit. Classical methods…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41513",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+  "url": "https://arxiv.org/abs/2612.41519",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Reinforcement learning (RL) has shown considerable success in a wide range of decision-making problems, yet it often suffers from slow learning and sample inefficiency. Learning from demonstrations can alleviate these limitations…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41519",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+  "url": "https://arxiv.org/abs/2612.41525",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Temporal difference learning for model predictive control (TD-MPC) and its recent variants achieve strong continuous control performance by learning task-oriented latent dynamics and performing short-horizon planning entirely in…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41525",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+  "url": "https://arxiv.org/abs/2612.41547",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Networks with few-bit weights and activations are cheap to run but hard to train, because the derivative of rounding is zero almost everywhere. The standard remedy is the straight-through estimator (STE), a deliberate fiction in…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41547",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.41557",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit network end training active.…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "AI Agents",
+   "Regulation"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41557",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
+  "url": "https://arxiv.org/abs/2612.41559",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Extended-reality (XR) headsets must predict head orientation to hide motion-to-photon latency. We present HeadPoseFormer, a compact transformer that predicts orientation 200 ms ahead for unseen users in the 9th Activity and…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41559",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+  "url": "https://arxiv.org/abs/2612.41589",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a linear direction. The existing reading method extracts such a direction at every…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "LLMs"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41589",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+  "url": "https://arxiv.org/abs/2612.41595",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "The usual standard error of K-fold cross-validation treats the n held-out losses as independent. They are not: losses in different folds are coupled through shared training points. When the effective number of parameters is…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "Regulation"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41595",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
+  "url": "https://arxiv.org/abs/2612.41608",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL). Recently, several methods have improved SFT by upweighting tokens that are already…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "Fine-tuning"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41608",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Transformation Paths in Residual Networks and Neural Flows",
+  "url": "https://arxiv.org/abs/2612.41614",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "A residual layer and an Euler step in a neural flow both add a displacement to the current state. An extra step can introduce a new transformation or follow the same dynamics more closely. We study these two uses of depth by…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.41614",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches",
+  "url": "https://arxiv.org/abs/2612.41630",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "A deployer who rewrites a safety contract in the system message expects a contract-conditioned model to change its behavior. We show when preference training can deliver that switch. When each contract has its own parameters, a…",
+  "published": "2026-12-29T05:00:00+00:00",
+  "topics": [
+   "AI Safety"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.41630",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "Discussed on Hacker News · 150 points · 80 comments",
+  "published": "2026-12-29T11:37:46+00:00",
+  "topics": [
+   "Regulation"
+  ],
+  "cluster": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "lead": true,
+  "also": []
  }
 ]
