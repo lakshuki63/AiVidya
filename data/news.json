@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:39+05:30",
+ "updated": "2026-12-30T03:05+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -41,12 +41,12 @@
    "count": 4
   },
   {
-   "topic": "Startups & Funding",
+   "topic": "Robotics",
    "count": 3
   },
   {
-   "topic": "Robotics",
-   "count": 2
+   "topic": "Startups & Funding",
+   "count": 3
   },
   {
    "topic": "Image & Video Gen",
@@ -66,6 +66,20 @@
   }
  ],
  "articles": [
+  {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "published": "2026-12-29T20:15:00+00:00",
+   "topics": [
+    "Robotics"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -149,7 +163,7 @@
    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 530 points · 293 comments",
+   "summary": "Discussed on Hacker News · 673 points · 376 comments",
    "published": "2026-12-29T11:37:46+00:00",
    "topics": [
     "Regulation"
@@ -175,7 +189,7 @@
    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 151 points · 79 comments",
+   "summary": "Discussed on Hacker News · 153 points · 80 comments",
    "published": "2026-12-29T05:47:47+00:00",
    "topics": [],
    "cluster": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
@@ -504,7 +518,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 431 points · 212 comments",
+   "summary": "Discussed on Hacker News · 450 points · 223 comments",
    "published": "2026-12-29T04:13:21+00:00",
    "topics": [],
    "cluster": "https://emeraldbook.org/news/dec-2526-2/",
@@ -605,7 +619,7 @@
    "url": "https://somebodygpt.com/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 394 points · 181 comments",
+   "summary": "Discussed on Hacker News · 398 points · 181 comments",
    "published": "2026-12-28T12:39:41+00:00",
    "topics": [],
    "cluster": "https://somebodygpt.com/",
@@ -617,7 +631,7 @@
    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 186 points · 156 comments",
+   "summary": "Discussed on Hacker News · 186 points · 157 comments",
    "published": "2026-12-28T00:19:36+00:00",
    "topics": [],
    "cluster": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
@@ -657,7 +671,7 @@
    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 237 points · 166 comments",
+   "summary": "Discussed on Hacker News · 238 points · 166 comments",
    "published": "2026-12-27T19:28:49+00:00",
    "topics": [],
    "cluster": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
@@ -719,7 +733,7 @@
    "url": "https://www.nippon.com/en/articles/-/58275",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 571 points · 279 comments",
+   "summary": "Discussed on Hacker News · 573 points · 279 comments",
    "published": "2026-12-27T09:16:39+00:00",
    "topics": [],
    "cluster": "https://www.nippon.com/en/articles/-/58275",
@@ -731,7 +745,7 @@
    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 150 points · 82 comments",
+   "summary": "Discussed on Hacker News · 151 points · 82 comments",
    "published": "2026-12-27T04:46:00+00:00",
    "topics": [
     "Chips & Compute"
@@ -2048,20 +2062,6 @@
    "published": "2026-12-23T05:00:00+00:00",
    "topics": [],
    "cluster": "https://arxiv.org/abs/2612.35808",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
-   "url": "https://arxiv.org/abs/2612.35823",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Brain graph learning provides a powerful framework for studying psychiatric disorders by modeling interactions among brain regions. However, existing approaches often treat brain regions as homogeneous nodes and overlook their…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.35823",
    "lead": true,
    "also": []
   }
