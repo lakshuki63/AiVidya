@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:57+05:30",
+ "updated": "2026-12-29T08:45+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -9,11 +9,11 @@
   "TechCrunch AI",
   "The Verge AI",
   "arXiv cs.AI",
-  "arXiv cs.LG",
-  "Hacker News"
+  "arXiv cs.LG"
  ],
  "sources_failed": [
-  "VentureBeat AI"
+  "VentureBeat AI",
+  "Hacker News"
  ],
  "trending": [
   {
@@ -25,16 +25,16 @@
    "count": 12
   },
   {
-   "topic": "AI Safety",
-   "count": 7
-  },
-  {
    "topic": "Regulation",
    "count": 7
   },
   {
    "topic": "Chips & Compute",
    "count": 7
+  },
+  {
+   "topic": "AI Safety",
+   "count": 6
   },
   {
    "topic": "Reasoning",
@@ -66,6 +66,44 @@
   }
  ],
  "articles": [
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "published": "2026-12-28T22:30:28+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "published": "2026-12-28T21:27:00+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "published": "2026-12-28T20:33:01+00:00",
+   "topics": [
+    "Startups & Funding"
+   ],
+   "cluster": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "I’m ready to hand my inbox over to AI",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
@@ -262,7 +300,7 @@
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "source": "TechCrunch AI",
    "category": "News",
-   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "published": "2026-12-26T21:30:32+00:00",
    "topics": [],
    "cluster": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -2030,44 +2068,6 @@
    "published": "2026-12-22T00:00:00+00:00",
    "topics": [],
    "cluster": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…",
-   "published": "2026-12-21T23:05:26+00:00",
-   "topics": [
-    "Chips & Compute"
-   ],
-   "cluster": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-   "url": "https://iacr.org/policy/ai_statement.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 108 points · 22 comments",
-   "published": "2026-12-21T22:56:11+00:00",
-   "topics": [],
-   "cluster": "https://iacr.org/policy/ai_statement.html",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "published": "2026-12-21T21:55:48+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
    "lead": true,
    "also": []
   }

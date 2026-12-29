@@ -1030,5 +1030,43 @@
   "cluster": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "lead": true,
   "also": []
+ },
+ {
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+  "published": "2026-12-28T22:30:28+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Can a word-guessing game keep AI under control?",
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "published": "2026-12-28T21:27:00+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+  "published": "2026-12-28T20:33:01+00:00",
+  "topics": [
+   "Startups & Funding"
+  ],
+  "cluster": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "lead": true,
+  "also": []
  }
 ]
