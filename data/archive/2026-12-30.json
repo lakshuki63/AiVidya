@@ -1328,5 +1328,43 @@
   "cluster": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
   "lead": true,
   "also": []
+ },
+ {
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "published": "2026-12-30T00:02:26+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "source": "TechCrunch AI",
+  "category": "News",
+  "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "published": "2026-12-29T23:23:56+00:00",
+  "topics": [],
+  "cluster": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the…",
+  "published": "2026-12-29T23:02:50+00:00",
+  "topics": [
+   "Startups & Funding"
+  ],
+  "cluster": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "lead": true,
+  "also": []
  }
 ]

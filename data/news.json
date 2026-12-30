@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:05+05:30",
+ "updated": "2026-12-30T08:32+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -9,20 +9,20 @@
   "TechCrunch AI",
   "The Verge AI",
   "arXiv cs.AI",
-  "arXiv cs.LG",
-  "Hacker News"
+  "arXiv cs.LG"
  ],
  "sources_failed": [
-  "VentureBeat AI"
+  "VentureBeat AI",
+  "Hacker News"
  ],
  "trending": [
   {
    "topic": "LLMs",
-   "count": 11
+   "count": 10
   },
   {
    "topic": "Regulation",
-   "count": 9
+   "count": 8
   },
   {
    "topic": "Chips & Compute",
@@ -41,16 +41,12 @@
    "count": 4
   },
   {
+   "topic": "Startups & Funding",
+   "count": 4
+  },
+  {
    "topic": "Robotics",
    "count": 3
-  },
-  {
-   "topic": "Startups & Funding",
-   "count": 3
-  },
-  {
-   "topic": "Image & Video Gen",
-   "count": 2
   },
   {
    "topic": "Reasoning",
@@ -63,15 +59,57 @@
   {
    "topic": "Benchmarks",
    "count": 2
+  },
+  {
+   "topic": "Open Source",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "published": "2026-12-30T00:02:26+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "published": "2026-12-29T23:23:56+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the…",
+   "published": "2026-12-29T23:02:50+00:00",
+   "topics": [
+    "Startups & Funding"
+   ],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
    "source": "TechCrunch AI",
    "category": "News",
-   "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
    "published": "2026-12-29T20:15:00+00:00",
    "topics": [
     "Robotics"
@@ -2021,47 +2059,6 @@
     "Chips & Compute"
    ],
    "cluster": "https://arxiv.org/abs/2612.35756",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
-   "url": "https://arxiv.org/abs/2612.35766",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Much of the knowledge of the Indonesian archipelago (Nusantara) is preserved in manuscripts written in regional scripts. Reading them requires not only recognizing the shapes of the characters but also knowing the language.…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.35766",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
-   "url": "https://arxiv.org/abs/2612.35807",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use,…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "AI Agents"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.35807",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "FlipPy: Pythonic Probabilistic Programming",
-   "url": "https://arxiv.org/abs/2612.35808",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Probabilistic programming languages provide a user-friendly interface for specifying complex probabilistic models and inference algorithms over those models. Within psychology and cognitive science, probabilistic programming…",
-   "published": "2026-12-23T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.35808",
    "lead": true,
    "also": []
   }
