@@ -1366,5 +1366,367 @@
   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
   "lead": true,
   "also": []
+ },
+ {
+  "title": "The year AI hacked it all",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious,…",
+  "published": "2026-12-23T19:09:02+00:00",
+  "topics": []
+ },
+ {
+  "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "source": "The Verge AI",
+  "category": "News",
+  "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel…",
+  "published": "2026-12-30T11:00:48+00:00",
+  "topics": [],
+  "cluster": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+  "url": "https://arxiv.org/abs/2612.45468",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45468",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+  "url": "https://arxiv.org/abs/2612.45484",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "AI Agents"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45484",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+  "url": "https://arxiv.org/abs/2612.45506",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "AI Agents"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45506",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+  "url": "https://arxiv.org/abs/2612.45519",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "Image & Video Gen",
+   "Healthcare AI"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45519",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+  "url": "https://arxiv.org/abs/2612.45553",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment,…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45553",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+  "url": "https://arxiv.org/abs/2612.45556",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "AI Agents",
+   "Open Source",
+   "RAG & Search"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45556",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+  "url": "https://arxiv.org/abs/2612.45560",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "AI Agents"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45560",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+  "url": "https://arxiv.org/abs/2612.45601",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "LLMs"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45601",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+  "url": "https://arxiv.org/abs/2612.45611",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while still generating seemingly…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "LLMs"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45611",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+  "url": "https://arxiv.org/abs/2612.45685",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45685",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+  "url": "https://arxiv.org/abs/2612.45692",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "Tool-using language agents can automate business processes without hard-coding a separate control flow for every user request, but they must still satisfy standing requirements over the data they modify. Existing guardrails…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "AI Agents",
+   "Coding AI"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45692",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+  "url": "https://arxiv.org/abs/2612.45710",
+  "source": "arXiv cs.AI",
+  "category": "Papers",
+  "summary": "The rapid advancement of artificial intelligence (AI) has improved productivity, scientific discovery, and economic opportunities. However, increasing demands for financial, human, computational, and environmental resources,…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45710",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+  "url": "https://arxiv.org/abs/2612.45397",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "LLMs"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45397",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+  "url": "https://arxiv.org/abs/2612.45398",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\\mathcal{F}_{\\mathcal{L}}=\\mathcal{F}_0$) across ten…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "AI Agents"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45398",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+  "url": "https://arxiv.org/abs/2612.45402",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG)…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45402",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
+  "url": "https://arxiv.org/abs/2612.45444",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control. In addition to enabling smarter compressor scheduling,…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45444",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Machine Learning-Based Radon Monitoring System",
+  "url": "https://arxiv.org/abs/2612.45478",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Radon (Rn) is a biological threat to cells due to its radioactivity. It is capable of penetrating the human body and damaging cellular DNA, causing mutations and interfering with cellular dy-namics. Human exposure to high…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45478",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+  "url": "https://arxiv.org/abs/2612.45481",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "Image & Video Gen",
+   "Healthcare AI"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45481",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations",
+  "url": "https://arxiv.org/abs/2612.45490",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "A classifier can recover the right projections and still misclassify inputs. We isolate the effects of projection choice, threshold fitting and modular aggregation on six synthetic tasks over prime fields. Our procedure ranks…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45490",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+  "url": "https://arxiv.org/abs/2612.45524",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear. For tabular foundation models, mechanistic studies show…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45524",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
+  "url": "https://arxiv.org/abs/2612.45532",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Pretrained time-series foundation models typically execute the same sequence of blocks once, independent of what the forecasting task is. But different tasks may benefit from spending additional computation, possibly at different…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "Chips & Compute"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45532",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
+  "url": "https://arxiv.org/abs/2612.45533",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "Language models are commonly fine-tuned to imitate other models. We study two distinct questions about the safety consequences of this practice in two ways: behaviorally, whether imitation produces target-specific convergence in…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "AI Safety",
+   "Fine-tuning"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45533",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "A two-level graph-kernel Fourier neural operator for multiscale operator learning",
+  "url": "https://arxiv.org/abs/2612.45564",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "The Fourier neural operator learns solution operators of partial differential equations with a global convolution that keeps only the lowest Fourier modes and is the same at every point. Both properties limit its accuracy on…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [],
+  "cluster": "https://arxiv.org/abs/2612.45564",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
+  "url": "https://arxiv.org/abs/2612.45579",
+  "source": "arXiv cs.LG",
+  "category": "Papers",
+  "summary": "We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months. A 681M-parameter model was pretrained on 39.8B tokens, grown in depth to 1.084B…",
+  "published": "2026-12-30T05:00:00+00:00",
+  "topics": [
+   "LLMs",
+   "Chips & Compute"
+  ],
+  "cluster": "https://arxiv.org/abs/2612.45579",
+  "lead": true,
+  "also": []
+ },
+ {
+  "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+  "url": "https://github.com/colombo-77/trapman",
+  "source": "Hacker News",
+  "category": "Community",
+  "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward…",
+  "published": "2026-12-29T11:30:35+00:00",
+  "topics": [
+   "AI Agents"
+  ],
+  "cluster": "https://github.com/colombo-77/trapman",
+  "lead": true,
+  "also": []
  }
 ]
