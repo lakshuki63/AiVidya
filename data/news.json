@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-30T17:49+05:30",
+ "updated": "2026-12-31T03:53+05:30",
  "sources_ok": [
   "Hugging Face",
+  "Google DeepMind",
   "OpenAI",
   "Google AI",
   "MIT Tech Review",
@@ -12,7 +13,6 @@
   "Hacker News"
  ],
  "sources_failed": [
-  "Google DeepMind",
   "VentureBeat AI"
  ],
  "trending": [
@@ -26,23 +26,23 @@
   },
   {
    "topic": "Chips & Compute",
-   "count": 8
+   "count": 7
   },
   {
    "topic": "Regulation",
-   "count": 5
+   "count": 6
   },
   {
    "topic": "Startups & Funding",
    "count": 4
   },
   {
-   "topic": "AI Safety",
+   "topic": "Healthcare AI",
    "count": 3
   },
   {
-   "topic": "Healthcare AI",
-   "count": 3
+   "topic": "Open Source",
+   "count": 2
   },
   {
    "topic": "Robotics",
@@ -53,19 +53,79 @@
    "count": 2
   },
   {
+   "topic": "AI Safety",
+   "count": 2
+  },
+  {
    "topic": "Fine-tuning",
    "count": 2
   },
   {
    "topic": "Coding AI",
    "count": 2
-  },
-  {
-   "topic": "Open Source",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "Nobody asked for this AI future",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 137 points · 109 comments",
+   "published": "2026-12-30T20:14:05+00:00",
+   "topics": [],
+   "cluster": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 380 # Comments: 296",
+   "published": "2026-12-30T18:09:34+00:00",
+   "topics": [],
+   "cluster": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's…",
+   "published": "2026-12-30T16:07:27+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "published": "2026-12-30T15:27:00+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the…",
+   "published": "2026-12-30T14:28:47+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
@@ -406,6 +466,18 @@
    "also": []
   },
   {
+   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 109 points · 125 comments",
+   "published": "2026-12-30T02:47:06+00:00",
+   "topics": [],
+   "cluster": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
    "source": "TechCrunch AI",
@@ -540,7 +612,7 @@
    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 711 points · 409 comments",
+   "summary": "Discussed on Hacker News · 720 points · 423 comments",
    "published": "2026-12-29T11:37:46+00:00",
    "topics": [
     "Regulation"
@@ -580,7 +652,7 @@
    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 155 points · 81 comments",
+   "summary": "Discussed on Hacker News · 155 points · 82 comments",
    "published": "2026-12-29T05:47:47+00:00",
    "topics": [],
    "cluster": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
@@ -909,10 +981,25 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 468 points · 238 comments",
+   "summary": "Discussed on Hacker News · 473 points · 240 comments",
    "published": "2026-12-29T04:13:21+00:00",
    "topics": [],
    "cluster": "https://emeraldbook.org/news/dec-2526-2/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "American companies must protect 'open-weight' AI from regulatory capture",
+   "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 100 points · 2 comments",
+   "published": "2026-12-28T23:38:45+00:00",
+   "topics": [
+    "Open Source",
+    "Regulation"
+   ],
+   "cluster": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
    "lead": true,
    "also": []
   },
@@ -951,6 +1038,20 @@
     "Startups & Funding"
    ],
    "cluster": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave,…",
+   "published": "2026-12-28T19:59:20+00:00",
+   "topics": [
+    "Chips & Compute"
+   ],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
    "lead": true,
    "also": []
   },
@@ -1010,7 +1111,7 @@
    "url": "https://somebodygpt.com/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 400 points · 181 comments",
+   "summary": "Discussed on Hacker News · 401 points · 184 comments",
    "published": "2026-12-28T12:39:41+00:00",
    "topics": [],
    "cluster": "https://somebodygpt.com/",
@@ -1022,7 +1123,7 @@
    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 186 points · 160 comments",
+   "summary": "Discussed on Hacker News · 187 points · 160 comments",
    "published": "2026-12-28T00:19:36+00:00",
    "topics": [],
    "cluster": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
@@ -1956,110 +2057,6 @@
    "published": "2026-12-24T05:00:00+00:00",
    "topics": [],
    "cluster": "https://arxiv.org/abs/2612.37893",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
-   "url": "https://arxiv.org/abs/2612.37926",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding…",
-   "published": "2026-12-24T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.37926",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
-   "url": "https://arxiv.org/abs/2612.37934",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this…",
-   "published": "2026-12-24T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.37934",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
-   "url": "https://arxiv.org/abs/2612.37948",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference.…",
-   "published": "2026-12-24T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.37948",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Higher-order Lie group solvers for protein backbone generative models",
-   "url": "https://arxiv.org/abs/2612.37989",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean diffusion and flow matching models, higher-order solvers are…",
-   "published": "2026-12-24T05:00:00+00:00",
-   "topics": [
-    "Image & Video Gen"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.37989",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
-   "url": "https://arxiv.org/abs/2612.37991",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Industrial text-classification fleets are built and maintained through an active-learning loop that solicits human labels until a stopping rule declares the model converged. The deployed rule, a windowed entropy-stability rule,…",
-   "published": "2026-12-24T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.37991",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "No human in the loop",
-   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "source": "The Verge AI",
-   "category": "News",
-   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current…",
-   "published": "2026-12-23T23:13:56+00:00",
-   "topics": [
-    "Education"
-   ],
-   "cluster": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "published": "2026-12-23T22:19:38+00:00",
-   "topics": [
-    "AI Safety"
-   ],
-   "cluster": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Anthropic's \"shadow company\" of AI agents",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 102 points · 93 comments",
-   "published": "2026-12-23T20:58:30+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
    "lead": true,
    "also": []
   }
