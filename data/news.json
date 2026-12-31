@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-31T03:53+05:30",
+ "updated": "2026-12-31T06:50+05:30",
  "sources_ok": [
   "Hugging Face",
-  "Google DeepMind",
   "OpenAI",
   "Google AI",
   "MIT Tech Review",
@@ -13,6 +12,7 @@
   "Hacker News"
  ],
  "sources_failed": [
+  "Google DeepMind",
   "VentureBeat AI"
  ],
  "trending": [
@@ -71,7 +71,7 @@
    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 137 points · 109 comments",
+   "summary": "Discussed on Hacker News · 173 points · 179 comments",
    "published": "2026-12-30T20:14:05+00:00",
    "topics": [],
    "cluster": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
@@ -83,7 +83,7 @@
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 380 # Comments: 296",
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 449 # Comments: 381",
    "published": "2026-12-30T18:09:34+00:00",
    "topics": [],
    "cluster": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
@@ -470,7 +470,7 @@
    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 109 points · 125 comments",
+   "summary": "Discussed on Hacker News · 110 points · 126 comments",
    "published": "2026-12-30T02:47:06+00:00",
    "topics": [],
    "cluster": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
@@ -612,7 +612,7 @@
    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 720 points · 423 comments",
+   "summary": "Discussed on Hacker News · 721 points · 423 comments",
    "published": "2026-12-29T11:37:46+00:00",
    "topics": [
     "Regulation"
@@ -652,7 +652,7 @@
    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 155 points · 82 comments",
+   "summary": "Discussed on Hacker News · 156 points · 82 comments",
    "published": "2026-12-29T05:47:47+00:00",
    "topics": [],
    "cluster": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
@@ -981,7 +981,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 473 points · 240 comments",
+   "summary": "Discussed on Hacker News · 474 points · 243 comments",
    "published": "2026-12-29T04:13:21+00:00",
    "topics": [],
    "cluster": "https://emeraldbook.org/news/dec-2526-2/",
