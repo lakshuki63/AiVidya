@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:10+05:30",
+ "updated": "2027-01-01T15:25+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -9,11 +9,11 @@
   "TechCrunch AI",
   "The Verge AI",
   "arXiv cs.AI",
-  "arXiv cs.LG",
-  "Hacker News"
+  "arXiv cs.LG"
  ],
  "sources_failed": [
-  "VentureBeat AI"
+  "VentureBeat AI",
+  "Hacker News"
  ],
  "trending": [
   {
