@@ -1,8 +1,7 @@
 {
- "updated": "2027-01-02T12:42+05:30",
+ "updated": "2027-01-02T14:49+05:30",
  "sources_ok": [
   "Hugging Face",
-  "Google DeepMind",
   "OpenAI",
   "Google AI",
   "MIT Tech Review",
@@ -13,6 +12,7 @@
   "Hacker News"
  ],
  "sources_failed": [
+  "Google DeepMind",
   "VentureBeat AI"
  ],
  "trending": [
@@ -421,7 +421,7 @@
    "url": "https://arxiv.org/abs/2612.49265",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 201 points · 32 comments",
+   "summary": "Discussed on Hacker News · 227 points · 34 comments",
    "published": "2027-01-01T20:54:03+00:00",
    "topics": [
     "Speech & Audio"
@@ -459,7 +459,7 @@
    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 107 points · 149 comments",
+   "summary": "Discussed on Hacker News · 109 points · 151 comments",
    "published": "2027-01-01T16:24:32+00:00",
    "topics": [],
    "cluster": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
@@ -471,7 +471,7 @@
    "url": "https://timjansen.id/p/feed/post/21",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 354 points · 219 comments",
+   "summary": "Discussed on Hacker News · 379 points · 226 comments",
    "published": "2027-01-01T15:42:20+00:00",
    "topics": [],
    "cluster": "https://timjansen.id/p/feed/post/21",
@@ -483,7 +483,7 @@
    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 448 points · 394 comments",
+   "summary": "Discussed on Hacker News · 453 points · 399 comments",
    "published": "2027-01-01T15:04:49+00:00",
    "topics": [],
    "cluster": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
@@ -510,7 +510,7 @@
    "url": "https://news.ycombinator.com/item?id=51146328",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 504 # Comments: 1000",
+   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 548 # Comments: 1081",
    "published": "2027-01-01T13:04:49+00:00",
    "topics": [
     "Coding AI"
@@ -600,7 +600,7 @@
    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 530 points · 549 comments",
+   "summary": "Discussed on Hacker News · 533 points · 549 comments",
    "published": "2026-12-31T09:16:33+00:00",
    "topics": [],
    "cluster": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
