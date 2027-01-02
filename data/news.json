@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:43+05:30",
+ "updated": "2027-01-02T12:42+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -18,7 +18,7 @@
  "trending": [
   {
    "topic": "LLMs",
-   "count": 26
+   "count": 25
   },
   {
    "topic": "AI Agents",
@@ -67,6 +67,342 @@
  ],
  "articles": [
   {
+   "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+   "url": "https://arxiv.org/abs/2612.49216",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49216",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+   "url": "https://arxiv.org/abs/2612.49247",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "AI Agents",
+    "Regulation"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49247",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "url": "https://arxiv.org/abs/2612.49257",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49257",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "url": "https://arxiv.org/abs/2612.49295",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49295",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "On the reliability of introspective self-reports in language models",
+   "url": "https://arxiv.org/abs/2612.49305",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49305",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+   "url": "https://arxiv.org/abs/2612.49306",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Multimodal"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49306",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+   "url": "https://arxiv.org/abs/2612.49312",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.49312",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+   "url": "https://arxiv.org/abs/2612.49335",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "AI Agents",
+    "Reasoning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49335",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+   "url": "https://arxiv.org/abs/2612.49351",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Benchmarks"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49351",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+   "url": "https://arxiv.org/abs/2612.49353",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49353",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+   "url": "https://arxiv.org/abs/2612.49363",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49363",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+   "url": "https://arxiv.org/abs/2612.49391",
+   "source": "arXiv cs.AI",
+   "category": "Papers",
+   "summary": "Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "Image & Video Gen"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49391",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+   "url": "https://arxiv.org/abs/2612.49175",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires support for rollouts with classifier-free guidance (CFG), off-policy…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Fine-tuning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49175",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "The Value of Feedback in Measuring Model Regressions",
+   "url": "https://arxiv.org/abs/2612.49212",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "A model can improve overall while becoming less reliable on some questions. We ask how many calls suffice to estimate the average drop in success probability, counting gains as zero. Let $\\rho$ bound the frequency of an old…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.49212",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+   "url": "https://arxiv.org/abs/2612.49238",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms,…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49238",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+   "url": "https://arxiv.org/abs/2612.49254",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.49254",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+   "url": "https://arxiv.org/abs/2612.49263",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "How often can fuzzy machine learning change an affect prediction when wearable sensors fail? We analyzed 1,060 windows from 15 WESAD participants using electrocardiography, electrodermal activity, respiration and electromyography.…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "Multimodal"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49263",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Scaling Predictive Coding to Large Language Models",
+   "url": "https://arxiv.org/abs/2612.49276",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Coding AI"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49276",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+   "url": "https://arxiv.org/abs/2612.49322",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Reasoning"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49322",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+   "url": "https://arxiv.org/abs/2612.49334",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task:…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49334",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+   "url": "https://arxiv.org/abs/2612.49340",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.49340",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Revisiting Universal Online Convex Optimization",
+   "url": "https://arxiv.org/abs/2612.49342",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Universal online convex optimization aims to attain the optimal regret bounds for multiple types of convex functions simultaneously without knowing the function type. In the literature, nearly all universal algorithms follow a…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [],
+   "cluster": "https://arxiv.org/abs/2612.49342",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Generalized Edit Flows Beyond Single-Token Edits",
+   "url": "https://arxiv.org/abs/2612.49356",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "Image & Video Gen"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49356",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+   "url": "https://arxiv.org/abs/2612.49359",
+   "source": "arXiv cs.LG",
+   "category": "Papers",
+   "summary": "When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate…",
+   "published": "2027-01-02T05:00:00+00:00",
+   "topics": [
+    "LLMs",
+    "Startups & Funding"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49359",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
    "source": "The Verge AI",
@@ -85,7 +421,7 @@
    "url": "https://arxiv.org/abs/2612.49265",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 101 points · 24 comments",
+   "summary": "Discussed on Hacker News · 201 points · 32 comments",
    "published": "2027-01-01T20:54:03+00:00",
    "topics": [
     "Speech & Audio"
@@ -119,11 +455,23 @@
    "also": []
   },
   {
+   "title": "Crusader Kings III and AI Use",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 107 points · 149 comments",
+   "published": "2027-01-01T16:24:32+00:00",
+   "topics": [],
+   "cluster": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "The frustrations of Show HN in the AI age",
    "url": "https://timjansen.id/p/feed/post/21",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 268 points · 168 comments",
+   "summary": "Discussed on Hacker News · 354 points · 219 comments",
    "published": "2027-01-01T15:42:20+00:00",
    "topics": [],
    "cluster": "https://timjansen.id/p/feed/post/21",
@@ -135,7 +483,7 @@
    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 426 points · 376 comments",
+   "summary": "Discussed on Hacker News · 448 points · 394 comments",
    "published": "2027-01-01T15:04:49+00:00",
    "topics": [],
    "cluster": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
@@ -162,7 +510,7 @@
    "url": "https://news.ycombinator.com/item?id=51146328",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 375 # Comments: 796",
+   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 504 # Comments: 1000",
    "published": "2027-01-01T13:04:49+00:00",
    "topics": [
     "Coding AI"
@@ -172,347 +520,11 @@
    "also": []
   },
   {
-   "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-   "url": "https://arxiv.org/abs/2612.49216",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49216",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
-   "url": "https://arxiv.org/abs/2612.49247",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "AI Agents",
-    "Regulation"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49247",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "url": "https://arxiv.org/abs/2612.49257",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49257",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-   "url": "https://arxiv.org/abs/2612.49295",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "AI Agents"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49295",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "On the reliability of introspective self-reports in language models",
-   "url": "https://arxiv.org/abs/2612.49305",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49305",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
-   "url": "https://arxiv.org/abs/2612.49306",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "Multimodal"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49306",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
-   "url": "https://arxiv.org/abs/2612.49312",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.49312",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
-   "url": "https://arxiv.org/abs/2612.49335",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "AI Agents",
-    "Reasoning"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49335",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
-   "url": "https://arxiv.org/abs/2612.49351",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "Regulation",
-    "Benchmarks"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49351",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Discovering Covert Group-Conditional Behavior in LLMs",
-   "url": "https://arxiv.org/abs/2612.49353",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49353",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
-   "url": "https://arxiv.org/abs/2612.49363",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49363",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
-   "url": "https://arxiv.org/abs/2612.49391",
-   "source": "arXiv cs.AI",
-   "category": "Papers",
-   "summary": "Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "Image & Video Gen"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49391",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
-   "url": "https://arxiv.org/abs/2612.49175",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires support for rollouts with classifier-free guidance (CFG), off-policy…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "Regulation",
-    "Fine-tuning"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49175",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "The Value of Feedback in Measuring Model Regressions",
-   "url": "https://arxiv.org/abs/2612.49212",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "A model can improve overall while becoming less reliable on some questions. We ask how many calls suffice to estimate the average drop in success probability, counting gains as zero. Let $\\rho$ bound the frequency of an old…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.49212",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
-   "url": "https://arxiv.org/abs/2612.49238",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms,…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49238",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
-   "url": "https://arxiv.org/abs/2612.49254",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.49254",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
-   "url": "https://arxiv.org/abs/2612.49263",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "How often can fuzzy machine learning change an affect prediction when wearable sensors fail? We analyzed 1,060 windows from 15 WESAD participants using electrocardiography, electrodermal activity, respiration and electromyography.…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "Multimodal"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49263",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Scaling Predictive Coding to Large Language Models",
-   "url": "https://arxiv.org/abs/2612.49276",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "Coding AI"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49276",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
-   "url": "https://arxiv.org/abs/2612.49322",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "Reasoning"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49322",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
-   "url": "https://arxiv.org/abs/2612.49334",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task:…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49334",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
-   "url": "https://arxiv.org/abs/2612.49340",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.49340",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Revisiting Universal Online Convex Optimization",
-   "url": "https://arxiv.org/abs/2612.49342",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Universal online convex optimization aims to attain the optimal regret bounds for multiple types of convex functions simultaneously without knowing the function type. In the literature, nearly all universal algorithms follow a…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [],
-   "cluster": "https://arxiv.org/abs/2612.49342",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Generalized Edit Flows Beyond Single-Token Edits",
-   "url": "https://arxiv.org/abs/2612.49356",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "Image & Video Gen"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49356",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
-   "url": "https://arxiv.org/abs/2612.49359",
-   "source": "arXiv cs.LG",
-   "category": "Papers",
-   "summary": "When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate…",
-   "published": "2027-01-01T05:00:00+00:00",
-   "topics": [
-    "LLMs",
-    "Startups & Funding"
-   ],
-   "cluster": "https://arxiv.org/abs/2612.49359",
-   "lead": true,
-   "also": []
-  },
-  {
    "title": "AI isn't out of control. Its CEOs are",
    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 192 points · 49 comments",
+   "summary": "Discussed on Hacker News · 195 points · 49 comments",
    "published": "2027-01-01T01:20:18+00:00",
    "topics": [],
    "cluster": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
@@ -538,7 +550,7 @@
    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 211 points · 176 comments",
+   "summary": "Discussed on Hacker News · 213 points · 178 comments",
    "published": "2026-12-31T22:05:10+00:00",
    "topics": [],
    "cluster": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
@@ -562,7 +574,7 @@
    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 104 points · 37 comments",
+   "summary": "Discussed on Hacker News · 105 points · 37 comments",
    "published": "2026-12-31T19:27:22+00:00",
    "topics": [],
    "cluster": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
@@ -588,7 +600,7 @@
    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 529 points · 547 comments",
+   "summary": "Discussed on Hacker News · 530 points · 549 comments",
    "published": "2026-12-31T09:16:33+00:00",
    "topics": [],
    "cluster": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
@@ -600,7 +612,7 @@
    "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 194 points · 103 comments",
+   "summary": "Discussed on Hacker News · 195 points · 103 comments",
    "published": "2026-12-31T08:00:01+00:00",
    "topics": [],
    "cluster": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
@@ -2057,18 +2069,6 @@
     "AI Safety"
    ],
    "cluster": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "AI debt insurance cost surges to record level",
-   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 238 points · 166 comments",
-   "published": "2026-12-27T19:28:49+00:00",
-   "topics": [],
-   "cluster": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
    "lead": true,
    "also": []
   }
