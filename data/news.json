@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:25+05:30",
+ "updated": "2027-01-02T05:43+05:30",
  "sources_ok": [
   "Hugging Face",
   "Google DeepMind",
@@ -9,16 +9,16 @@
   "TechCrunch AI",
   "The Verge AI",
   "arXiv cs.AI",
-  "arXiv cs.LG"
+  "arXiv cs.LG",
+  "Hacker News"
  ],
  "sources_failed": [
-  "VentureBeat AI",
-  "Hacker News"
+  "VentureBeat AI"
  ],
  "trending": [
   {
    "topic": "LLMs",
-   "count": 27
+   "count": 26
   },
   {
    "topic": "AI Agents",
@@ -29,15 +29,11 @@
    "count": 7
   },
   {
-   "topic": "Image & Video Gen",
-   "count": 4
-  },
-  {
    "topic": "Reasoning",
    "count": 4
   },
   {
-   "topic": "Healthcare AI",
+   "topic": "Coding AI",
    "count": 4
   },
   {
@@ -49,11 +45,15 @@
    "count": 3
   },
   {
+   "topic": "Image & Video Gen",
+   "count": 3
+  },
+  {
    "topic": "Benchmarks",
    "count": 3
   },
   {
-   "topic": "Coding AI",
+   "topic": "Healthcare AI",
    "count": 3
   },
   {
@@ -66,6 +66,111 @@
   }
  ],
  "articles": [
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+   "published": "2027-01-01T21:55:18+00:00",
+   "topics": [
+    "Speech & Audio"
+   ],
+   "cluster": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 101 points · 24 comments",
+   "published": "2027-01-01T20:54:03+00:00",
+   "topics": [
+    "Speech & Audio"
+   ],
+   "cluster": "https://arxiv.org/abs/2612.49265",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch AI",
+   "category": "News",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "published": "2027-01-01T18:00:00+00:00",
+   "topics": [],
+   "cluster": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge AI",
+   "category": "News",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
+   "published": "2027-01-01T16:56:47+00:00",
+   "topics": [],
+   "cluster": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 268 points · 168 comments",
+   "published": "2027-01-01T15:42:20+00:00",
+   "topics": [],
+   "cluster": "https://timjansen.id/p/feed/post/21",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 426 points · 376 comments",
+   "published": "2027-01-01T15:04:49+00:00",
+   "topics": [],
+   "cluster": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a…",
+   "published": "2027-01-01T14:12:19+00:00",
+   "topics": [
+    "AI Agents",
+    "Coding AI"
+   ],
+   "cluster": "https://news.ycombinator.com/item?id=51147014",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 375 # Comments: 796",
+   "published": "2027-01-01T13:04:49+00:00",
+   "topics": [
+    "Coding AI"
+   ],
+   "cluster": "https://news.ycombinator.com/item?id=51146328",
+   "lead": true,
+   "also": []
+  },
   {
    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
    "url": "https://arxiv.org/abs/2612.49216",
@@ -407,7 +512,7 @@
    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 157 points · 39 comments",
+   "summary": "Discussed on Hacker News · 192 points · 49 comments",
    "published": "2027-01-01T01:20:18+00:00",
    "topics": [],
    "cluster": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
@@ -433,7 +538,7 @@
    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 181 points · 127 comments",
+   "summary": "Discussed on Hacker News · 211 points · 176 comments",
    "published": "2026-12-31T22:05:10+00:00",
    "topics": [],
    "cluster": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
@@ -449,6 +554,18 @@
    "published": "2026-12-31T19:27:58+00:00",
    "topics": [],
    "cluster": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "lead": true,
+   "also": []
+  },
+  {
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "source": "Hacker News",
+   "category": "Community",
+   "summary": "Discussed on Hacker News · 104 points · 37 comments",
+   "published": "2026-12-31T19:27:22+00:00",
+   "topics": [],
+   "cluster": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
    "lead": true,
    "also": []
   },
@@ -471,7 +588,7 @@
    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 507 points · 517 comments",
+   "summary": "Discussed on Hacker News · 529 points · 547 comments",
    "published": "2026-12-31T09:16:33+00:00",
    "topics": [],
    "cluster": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
@@ -483,7 +600,7 @@
    "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 192 points · 99 comments",
+   "summary": "Discussed on Hacker News · 194 points · 103 comments",
    "published": "2026-12-31T08:00:01+00:00",
    "topics": [],
    "cluster": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
@@ -826,11 +943,25 @@
    "also": []
   },
   {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "Hugging Face",
+   "category": "Open source",
+   "summary": "",
+   "published": "2026-12-31T00:00:00+00:00",
+   "topics": [
+    "AI Agents"
+   ],
+   "cluster": "https://huggingface.co/blog/agentic-resource-discovery",
+   "lead": true,
+   "also": []
+  },
+  {
    "title": "Nobody asked for this AI future",
    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "Discussed on Hacker News · 200 points · 227 comments",
+   "summary": "Discussed on Hacker News · 201 points · 227 comments",
    "published": "2026-12-30T20:14:05+00:00",
    "topics": [],
    "cluster": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
@@ -842,7 +973,7 @@
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "source": "Hacker News",
    "category": "Community",
-   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 562 # Comments: 446",
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 570 # Comments: 447",
    "published": "2026-12-30T18:09:34+00:00",
    "topics": [],
    "cluster": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
@@ -1245,20 +1376,6 @@
    "published": "2026-12-30T00:02:26+00:00",
    "topics": [],
    "cluster": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "source": "Hugging Face",
-   "category": "Open source",
-   "summary": "",
-   "published": "2026-12-30T00:00:00+00:00",
-   "topics": [
-    "AI Agents"
-   ],
-   "cluster": "https://huggingface.co/blog/agentic-resource-discovery",
    "lead": true,
    "also": []
   },
@@ -1952,118 +2069,6 @@
    "published": "2026-12-27T19:28:49+00:00",
    "topics": [],
    "cluster": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Things AI won't do in 2027",
-   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 115 points · 101 comments",
-   "published": "2026-12-27T19:18:59+00:00",
-   "topics": [],
-   "cluster": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-   "published": "2026-12-27T17:00:00+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "source": "Google DeepMind",
-   "category": "Research lab",
-   "summary": "",
-   "published": "2026-12-27T14:50:31+00:00",
-   "topics": [],
-   "cluster": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 437 points · 345 comments",
-   "published": "2026-12-27T13:29:24+00:00",
-   "topics": [
-    "Chips & Compute"
-   ],
-   "cluster": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 580 points · 280 comments",
-   "published": "2026-12-27T09:16:39+00:00",
-   "topics": [],
-   "cluster": "https://www.nippon.com/en/articles/-/58275",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 151 points · 83 comments",
-   "published": "2026-12-27T04:46:00+00:00",
-   "topics": [
-    "Chips & Compute"
-   ],
-   "cluster": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "US bill would require identity checks to download certain AI models",
-   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 137 points · 76 comments",
-   "published": "2026-12-26T23:38:35+00:00",
-   "topics": [],
-   "cluster": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "source": "TechCrunch AI",
-   "category": "News",
-   "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "published": "2026-12-26T21:30:32+00:00",
-   "topics": [],
-   "cluster": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "lead": true,
-   "also": []
-  },
-  {
-   "title": "Biology won't fall to AI the way math did",
-   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "summary": "Discussed on Hacker News · 141 points · 232 comments",
-   "published": "2026-12-26T19:49:28+00:00",
-   "topics": [],
-   "cluster": "https://bartkolendowski.com/writing/biology-is-not-math.html",
    "lead": true,
    "also": []
   }
